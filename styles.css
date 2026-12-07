@@ -2221,14 +2221,15 @@ section[id] {
   color: var(--ink-dark);
   overflow-y: auto;
   transform: translateX(100%);
-  transition: transform 0.58s var(--ease-expo);
-  box-shadow: -24px 0 80px rgba(0, 0, 0, 0.4);
+  transition: transform 0.58s var(--ease-expo), box-shadow 0.4s ease;
+  box-shadow: none;
   display: flex;
   flex-direction: column;
 }
 
 .case-drawer.is-open {
   transform: translateX(0);
+  box-shadow: -24px 0 80px rgba(0, 0, 0, 0.4);
 }
 
 .drawer-sticky-bar {
