@@ -6,22 +6,19 @@
   'use strict';
 
   /* ------------------------------------------------------------------------
-     1. REAL ASSETS FROM ALESSIA'S ARCHIVE + MDA TV PENDING PLACEHOLDERS
+     1. REAL ASSETS FROM ALESSIA'S ARCHIVE (ZERO DUPLICATE IMAGERY)
      ------------------------------------------------------------------------ */
   const MEDIA = {
     // Folder 02: Studio Portraits & Personal Brand
     heroPortrait: 'assets/img/retrato-01-hero.jpg',
     aboutMarketing: 'assets/img/retrato-05-marketing.jpg',
-    aboutBooks: 'assets/img/retrato-06-libros.jpg',
-    portraitPhone: 'assets/img/retrato-02-telefono.jpg',
-    portraitIpad: 'assets/img/retrato-03-ipad.jpg',
-    portraitGlasses: 'assets/img/retrato-04-lentes.jpg',
 
     // Folder 07: Official Cannes Lions RHSA 2025 Application Video (16:9 · 01:39)
     cannesAppVideo: 'assets/video/alessia-cannes-application.mp4',
     cannesAppPoster: 'assets/img/posters/poster-cannes-application.jpg',
 
-    // Folder 03: Case 01 — Ron Roble — Brigadeiro Roble (3 Photos + 5 Real Reels)
+    // Folder 03: Case 01 — Ron Roble — Brigadeiro Roble (Horizontal Nano Banana Cover + 3 Unique Photos + 5 Real Reels)
+    ronCoverHorizontal: 'assets/img/ron-roble-cover-horizontal.jpg',
     ronPhoto1: 'assets/img/ron-01-producto.jpg',
     ronPhoto2: 'assets/img/ron-02-mesa-evento.jpg',
     ronPhoto3: 'assets/img/ron-03-chef-activacion.jpg',
@@ -36,31 +33,28 @@
     ronVid5: 'assets/video/ron-05-vista-alegre-evento.mp4',
     ronPoster5: 'assets/img/posters/poster-ron-05.jpg',
 
-    // Folder 04: Case 02 — MDA Televisión (Real Official Channel Video + Curated Broadcast Stills)
-    mdaHero: 'assets/img/posters/poster-mda-reel.jpg',
+    // Folder 04: Case 02 — MDA Televisión (Distinct Outside Cover + Official Channel Video)
+    mdaCover: 'assets/img/posters/poster-mda-reel.jpg',
+    mdaVideoPoster: 'assets/img/posters/poster-mda-video.jpg',
     mdaVideo: 'assets/video/mda-television-reel.mp4',
-    mdaStill1: 'assets/img/mda-still-01-logo.jpg',
-    mdaStill2: 'assets/img/mda-still-02-alessia-mic.jpg',
-    mdaStill3: 'assets/img/mda-still-03-emmanuel.jpg',
 
-    // Folder 05: Case 03 — El Caraqueño (Zoomed IMG_6674 Logo Cover + Official Intro Video + 5 Studio Photos)
+    // Folder 05: Case 03 — El Caraqueño (IMG_6674 Cover + Macarena 30s Main Video + Pitch Intro Video + 2 Unique On-Set Photos)
     carCoverLogo: 'assets/img/caraqueno-cover-logo.jpg',
+    carMacarenaVid: 'assets/video/el-caraqueno-macarena-30s.mp4',
+    carMacarenaPoster: 'assets/img/posters/poster-caraqueno-macarena.jpg',
     carIntroVid: 'assets/video/el-caraqueno-intro.mp4',
     carIntroPoster: 'assets/img/posters/poster-caraqueno-intro.jpg',
     carOnSetCam: 'assets/img/caraqueno-01-camara-set.jpg',
-    carLogoPortrait: 'assets/img/caraqueno-02-logo-retrato.jpg',
-    carLogoSeated: 'assets/img/caraqueno-03-logo-sentada.jpg',
-    carStudioMic: 'assets/img/caraqueno-04-microfono.jpg',
     carChromaMonitor: 'assets/img/caraqueno-05-chroma-monitor.jpg',
 
-    // Folder 06: Case 04 — Cortometraje Regresa Pronto (1 Real 16:9 Trailer + 3 Real Stills)
+    // Folder 06: Case 04 — Cortometraje Regresa Pronto (Cover + Trailer + 2 Unique On-Set Stills)
     filmMonitor: 'assets/img/regresa-01-monitor-crew.jpg',
     filmCamera: 'assets/img/regresa-02-camara-crew.jpg',
     filmPortrait: 'assets/img/regresa-03-retrato-set.jpg',
     filmTrailerVid: 'assets/video/regresa-pronto-trailer.mp4',
     filmTrailerPoster: 'assets/img/posters/poster-regresa-trailer.jpg',
 
-    // Folder 02: Section 04 — Personal Brand & Marketing Education Reels (4 Real 9:16 Videos)
+    // Folder 02: Section 04 — Personal Brand & Marketing Education Reels (4 Real Videos)
     eduVid1: 'assets/video/edu-01-comunidad.mp4',
     eduPoster1: 'assets/img/posters/poster-edu-01.jpg',
     eduVid2: 'assets/video/edu-02-cannes-fomo.mp4',
@@ -90,7 +84,6 @@
       hero_manifesto: 'Driving brands, stories, and opportunities from Venezuela with creativity, vision, and resilience.',
       hero_cta_reel: 'Watch Cannes Application Video',
       hero_cta_work: 'Explore Selected Work',
-      hero_slot_badge: 'ALESSIA IACHINI · EDITORIAL PORTRAIT',
       hero_reel_kicker: 'CANNES LIONS APPLICATION VIDEO',
       hero_reel_title: 'Official Video Presentation (01:39)',
       hero_cred_1: 'B.A. in Social Communication (UCAB) · Marketing & Audiovisual Production',
@@ -103,8 +96,6 @@
       about_statement: '<strong>Alessia Iachini</strong> integrates brand strategy and creative direction to develop high-impact projects and audiovisual production.',
       about_p1: 'I hold a <strong>B.A. in Social Communication with a concentration in Marketing and Audiovisual Production from Universidad Católica Andrés Bello (UCAB)</strong>, backed by more than five years of continuous experience in media, audiovisual production direction, and commercial positioning strategy.',
       about_p2: 'At the helm of my own marketing agency, I lead partnerships and campaigns with measurable results. In 2025, I was selected as the first Venezuelan delegate at the Cannes Lions Roger Hatchuel Academy — an experience that strengthened my commitment to mentoring young creative talent.',
-      about_cap_1: 'PORTRAIT · BRAND STRATEGY',
-      about_cap_2: 'STUDIO · STRATEGIC LEADERSHIP',
       tag_1: 'Brand Strategy',
       tag_2: 'Creative Direction',
       tag_3: 'Executive Production',
@@ -121,6 +112,24 @@
       imp_3_val: 'Cannes Lions RHSA 2025',
       imp_3_desc: 'First Venezuelan delegate selected for the academy and mentor to the 2026 cohort.',
 
+      srv_kicker: 'STRATEGIC SERVICES',
+      srv_heading: 'Services &amp; <strong>Strategic Advisory.</strong>',
+      srv_cta: 'Inquire about a service',
+      srv_what_label: 'What it is',
+      srv_who_label: 'Who it’s for',
+      srv_1_badge: 'PILLAR 01 · DIAGNOSIS & ROADMAP',
+      srv_1_title: '1:1 Strategic Advisory',
+      srv_1_what: 'Personalized diagnostic sessions, profile audits, value-proposition clarity, content planning, and an actionable commercial roadmap.',
+      srv_1_who: 'Entrepreneurs, personal brands, and businesses posting without clear direction that need expert strategic guidance to start selling.',
+      srv_2_badge: 'PILLAR 02 · POSITIONING',
+      srv_2_title: 'Brand Strategy & Identity',
+      srv_2_what: 'Definition of brand DNA, tone of voice, communication pillars, campaign concepts, and strategic co-branding and experiential marketing partnerships.',
+      srv_2_who: 'Launching or rebranding businesses aiming to differentiate with authority and stop competing solely on price or discounts.',
+      srv_3_badge: 'PILLAR 03 · PURPOSEFUL EXECUTION',
+      srv_3_title: 'Creative Direction & Content Production',
+      srv_3_what: 'Campaign conceptualization, strategic scripting for Reels, art direction, and conversion-focused audiovisual supervision.',
+      srv_3_who: 'Established companies that need to elevate their visual and communication standards without losing commercial focus.',
+
       work_kicker: 'SELECTED CASE STUDIES',
       work_heading: 'Work built at the intersection of <strong>strategy & storytelling.</strong>',
       work_sub: 'Select any case study to explore native HD campaign videos, on-set photography, strategic context, and verified commercial impact.',
@@ -132,7 +141,7 @@
 
       edu_kicker: 'PERSONAL BRAND & EDUCATION',
       edu_heading: 'Marketing strategy, <strong>decoded for founders & creatives.</strong>',
-      edu_sub: 'Vertical 9:16 educational reels focused strictly on brand strategy, creative insight, and business clarity for emerging ventures (distinct from television hosting on «El Caraqueño»).',
+      edu_sub: 'Strategic brand analysis, market trends, and creative leadership for emerging brands and founders.',
       reels_pause: 'Pause Motion',
       reels_resume: 'Resume Motion',
       comm_title: 'Join the Marketing & Creative Leadership Community',
@@ -147,12 +156,6 @@
       cannes_title: 'Cannes Lions Roger Hatchuel Student Academy',
       cannes_desc: 'Selected as the First Venezuelan Delegate at the Cannes Lions Roger Hatchuel Student Academy (RHSA ’25), representing emerging Latin American talent and fostering mentorship for young creative professionals.',
       cannes_mentor: 'Following her participation, Alessia took on the role of mentor for Venezuelan candidates in the 2026 cohort, achieving the official selection and participation of a mentored delegate at the festival.',
-      cannes_p1: 'PHOTO 01 / 04 · OFFICIAL CERTIFICATE',
-      cannes_p2: 'PHOTO 02 / 04 · ACADEMY STAGE',
-      cannes_p3: 'PHOTO 03 / 04 · WORKSHOP SESSIONS',
-      cannes_p4: 'PHOTO 04 / 04 · GLOBAL COHORT 2025',
-      cannes_p5: 'CANNES LIONS · LIVE TEAM PITCH',
-      cannes_p6: 'FEVAP · KEYNOTE STAGE SPEAKER',
       press_heading: 'Press Clippings & Verified Media Coverage',
       press_read: 'Read publication',
 
@@ -166,7 +169,6 @@
       ucab_acc_text: 'An empirical investigation into how agile brand positioning, customer-centric service design, and omnichannel financial innovation propelled Bancamiga to a 3.54% share of the private banking sector and 5th place in Venezuela’s national banking ranking — offering a replicable blueprint for disruptive growth in emerging markets.',
       ucab_btn_repo: 'Read & Download on Saber UCAB',
       ucab_btn_modal: 'Open Interactive Thesis Reader',
-      ucab_photo_cap: 'UCAB GRADUATION · CARACAS',
 
       cred_tag: 'ACADEMIC CREDENTIALS & CERTIFICATIONS',
       cred_title: 'Academic Rigor & Executive Mastery',
@@ -183,7 +185,6 @@
       ucv_title: 'University Certification in Voiceover & Broadcasting',
       ucv_inst: 'School of Social Communication — Universidad Central de Venezuela',
       ucv_desc: 'Certified broadcaster and commercial voice talent for television, institutional narration, and brand manifestos.',
-      ucv_photo_cap: 'BROADCASTING · STUDIO MIC',
       ucv_seal: 'Certificado de Locución Nº 62.760 · Cohorte CCXLVII',
       ucv_pdf_btn: 'Official UCV Certificate (PDF) ↗',
 
@@ -211,7 +212,6 @@
       drawer_prev: 'Prev Case',
       drawer_next: 'Next Case',
       drawer_close: 'Close',
-      photo_kicker: 'ALESSIA IACHINI · ARCHIVE',
 
       res_modal_kicker: 'SABER UCAB · INTERACTIVE THESIS READER',
       res_modal_title: 'Disruptive Marketing in the Banking Industry: Case Study of Bancamiga in Venezuela',
@@ -239,12 +239,12 @@
       map_desc: 'Navigate directly to any section of Alessia Iachini’s official personal brand and audiovisual portfolio:',
       map_s1_t: 'Hero & Official Video Presentation',
       map_s1_d: 'Headline, manifesto, editorial portrait, and Cannes Lions application video (01:39).',
-      map_s2_t: 'Executive Profile & Studio Lookbook',
-      map_s2_d: 'First-person biography, six studio portraits, core disciplines, and key track-record milestones.',
+      map_s2_t: 'Executive Profile & Strategic Services',
+      map_s2_d: 'First-person biography, key track-record milestones, and the 3-pillar strategic service structure.',
       map_s3_t: 'Selected Case Studies (4 Projects)',
-      map_s3_d: 'Ron Roble (5 reels + 3 photos), MDA Televisión, «El Caraqueño» (5 photos), and «Regresa Pronto» (trailer + stills).',
+      map_s3_d: 'Ron Roble, MDA Televisión, «El Caraqueño», and Short Film «Regresa Pronto».',
       map_s4_t: 'Personal Brand & Marketing Education',
-      map_s4_d: 'Floating stream of 9:16 vertical strategy reels with native HD playback and Instagram community access.',
+      map_s4_d: 'Floating stream of marketing strategy videos with native HD playback and Instagram community access.',
       map_s5_t: 'Recognition, Verified Press & Academic Credentials',
       map_s5_d: 'Cannes Lions RHSA 2025 & 2026 mentorship, curated press links, UCAB Bancamiga thesis reader, IESA Master in Marketing, and UCV Certificate PDF.',
       map_s6_t: 'Institutional Closing & Direct Contact',
@@ -265,7 +265,6 @@
       hero_manifesto: 'Impulsando marcas, historias y oportunidades desde Venezuela con creatividad, visión y resiliencia.',
       hero_cta_reel: 'Ver video de postulación a Cannes',
       hero_cta_work: 'Explorar casos de estudio',
-      hero_slot_badge: 'ALESSIA IACHINI · RETRATO EDITORIAL',
       hero_reel_kicker: 'VIDEO DE POSTULACIÓN · CANNES LIONS',
       hero_reel_title: 'Presentación Oficial en Video (01:39)',
       hero_cred_1: 'Licenciada en Comunicación Social (UCAB) · Mención Mercadeo y Producción Audiovisual',
@@ -278,8 +277,6 @@
       about_statement: '<strong>Alessia Iachini</strong> integra estrategia de marca y dirección creativa para desarrollar proyectos y producción de alto impacto.',
       about_p1: 'Soy <strong>Licenciada en Comunicación Social con mención en Mercadeo y Producción Audiovisual por la Universidad Católica Andrés Bello (UCAB)</strong>, respaldada por más de 5 años de trayectoria continua en medios de comunicación, dirección de producción audiovisual y estrategia de posicionamiento comercial.',
       about_p2: 'Al frente de mi propia agencia de marketing, lidero alianzas y campañas con resultados medibles. En 2025 fui seleccionada como la primera delegada venezolana en la Cannes Lions Roger Hatchuel Academy, una experiencia que impulsó mi compromiso con la mentoría de jóvenes talentos creativos.',
-      about_cap_1: 'RETRATO · ESTRATEGIA DE MARCA',
-      about_cap_2: 'ESTUDIO · LIDERAZGO ESTRATÉGICO',
       tag_1: 'Estrategia de Marca',
       tag_2: 'Dirección Creativa',
       tag_3: 'Producción Ejecutiva',
@@ -296,6 +293,24 @@
       imp_3_val: 'Cannes Lions RHSA 2025',
       imp_3_desc: 'Primera delegada venezolana seleccionada en la academia y mentora oficial de la cohorte 2026.',
 
+      srv_kicker: 'SERVICIOS ESTRATÉGICOS',
+      srv_heading: 'Servicios y <strong>Acompañamiento Estratégico.</strong>',
+      srv_cta: 'Consultar disponibilidad',
+      srv_what_label: 'Qué es',
+      srv_who_label: 'Para quién es',
+      srv_1_badge: 'PILAR 01 · DIAGNÓSTICO Y DIRECCIÓN',
+      srv_1_title: 'Asesorías Estratégicas 1:1',
+      srv_1_what: 'Sesiones personalizadas de diagnóstico, auditoría de perfil, claridad en la propuesta de valor, planificación de contenido y hoja de ruta comercial.',
+      srv_1_who: 'Emprendedores, marcas personales o negocios que sienten que publican sin rumbo y necesitan dirección experta para empezar a vender.',
+      srv_2_badge: 'PILAR 02 · POSICIONAMIENTO',
+      srv_2_title: 'Estrategia de Marca e Identidad',
+      srv_2_what: 'Definición del ADN de marca, tono de voz, pilares de comunicación, conceptos de campaña y colaboraciones basadas en co-branding y marketing de experiencia.',
+      srv_2_who: 'Marcas en lanzamiento o proceso de rebranding que buscan diferenciarse y dejar de competir únicamente por precio o descuentos.',
+      srv_3_badge: 'PILAR 03 · EJECUCIÓN CON PROPÓSITO',
+      srv_3_title: 'Dirección Creativa y Producción de Contenido',
+      srv_3_what: 'Conceptualización de campañas, guionización estratégica para Reels, dirección de arte y supervisión audiovisual enfocada en conversión.',
+      srv_3_who: 'Empresas en operación que necesitan elevar su estándar visual y comunicacional sin perder foco comercial.',
+
       work_kicker: 'PORTAFOLIO · CASOS SELECCIONADOS',
       work_heading: 'Proyectos concebidos entre <strong>estrategia y narrativa audiovisual.</strong>',
       work_sub: 'Selecciona cada proyecto para explorar el caso de estudio completo: piezas audiovisuales en alta definición, fotografía de producción y resultados comerciales verificables.',
@@ -307,7 +322,7 @@
 
       edu_kicker: 'MARCA PERSONAL Y DIVULGACIÓN EN MERCADEO',
       edu_heading: 'Estrategia de marca y criterio comercial <strong>para fundadores y creativos.</strong>',
-      edu_sub: 'Cápsulas verticales (9:16) dedicadas al análisis estratégico, las tendencias de mercado y el liderazgo creativo para marcas emergentes (un eje independiente de la conducción televisiva en «El Caraqueño»).',
+      edu_sub: 'Análisis estratégico, tendencias de mercado y liderazgo creativo para marcas emergentes y emprendedores.',
       reels_pause: 'Pausar movimiento',
       reels_resume: 'Reanudar movimiento',
       comm_title: 'Únete a la comunidad de Mercadeo y Liderazgo Creativo',
@@ -322,12 +337,6 @@
       cannes_title: 'Cannes Lions Roger Hatchuel Student Academy',
       cannes_desc: 'Primera Delegada Venezolana seleccionada en la Cannes Lions Roger Hatchuel Student Academy (RHSA ’25), representando al talento emergente latinoamericano y promoviendo la mentoría para jóvenes creativos.',
       cannes_mentor: 'Tras su paso por el certamen, Alessia asumió el rol de mentora para los aspirantes venezolanos de la cohorte 2026, logrando la selección y participación efectiva de un delegado apadrinado en el festival.',
-      cannes_p1: 'FOTO 01 / 04 · CERTIFICADO OFICIAL',
-      cannes_p2: 'FOTO 02 / 04 · PRESENTACIÓN EN ESCENARIO',
-      cannes_p3: 'FOTO 03 / 04 · TALLERES Y SESIONES',
-      cannes_p4: 'FOTO 04 / 04 · COHORTE GLOBAL 2025',
-      cannes_p5: 'CANNES LIONS · PRESENTACIÓN GRUPAL',
-      cannes_p6: 'FEVAP · PONENCIA EN ESCENARIO',
       press_heading: 'Recortes de Prensa y Cobertura Mediática Verificada',
       press_read: 'Leer publicación',
 
@@ -341,7 +350,6 @@
       ucab_acc_text: 'Tesis de grado publicada en el repositorio Saber UCAB que analiza cómo el posicionamiento ágil, la innovación omnicanal y una experiencia centrada en el cliente impulsaron a Bancamiga hasta alcanzar el 3,54 % de participación en la banca privada y el 5.º lugar del ranking bancario nacional, consolidando un caso de referencia para mercados complejos.',
       ucab_btn_repo: 'Leer y descargar en Saber UCAB',
       ucab_btn_modal: 'Abrir visor interactivo de tesis',
-      ucab_photo_cap: 'GRADUACIÓN UCAB · CARACAS',
 
       cred_tag: 'FORMACIÓN ACADÉMICA Y CREDENCIALES OFICIALES',
       cred_title: 'Rigor Académico y Dominio en Medios',
@@ -358,7 +366,6 @@
       ucv_title: 'Certificación Universitaria en Locución',
       ucv_inst: 'Escuela de Comunicación Social — Universidad Central de Venezuela',
       ucv_desc: 'Locutora certificada para televisión, narración institucional, vocería corporativa y campañas audiovisuales.',
-      ucv_photo_cap: 'LOCUCIÓN · MICRÓFONO DE ESTUDIO',
       ucv_seal: 'Certificado de Locución N.º 62.760 · Cohorte CCXLVII',
       ucv_pdf_btn: 'Constancia Oficial UCV (PDF) ↗',
 
@@ -386,7 +393,6 @@
       drawer_prev: 'Caso anterior',
       drawer_next: 'Siguiente caso',
       drawer_close: 'Cerrar',
-      photo_kicker: 'ALESSIA IACHINI · ARCHIVO EDITORIAL',
 
       res_modal_kicker: 'SABER UCAB · VISOR INTERACTIVO DE TESIS DE GRADO',
       res_modal_title: 'Marketing Disruptivo en la Industria Bancaria: Análisis del Caso Bancamiga en Venezuela',
@@ -414,12 +420,12 @@
       map_desc: 'Desplázate directamente hacia cualquier sección del portafolio oficial de Alessia Iachini:',
       map_s1_t: 'Portada y Presentación Oficial en Video',
       map_s1_d: 'Titular, manifiesto profesional, retrato editorial y video oficial de postulación a Cannes Lions (01:39).',
-      map_s2_t: 'Perfil Ejecutivo y Galería de Estudio',
-      map_s2_d: 'Reseña biográfica, seis retratos editoriales de estudio, especialidades e hitos clave de trayectoria.',
+      map_s2_t: 'Perfil Ejecutivo y Servicios Estratégicos',
+      map_s2_d: 'Reseña biográfica, hitos clave de trayectoria y estructura de servicios en tres pilares.',
       map_s3_t: 'Casos de Estudio Seleccionados (4 Proyectos)',
-      map_s3_d: 'Ron Roble (5 reels y 3 fotos), MDA Televisión, «El Caraqueño» (5 fotografías) y «Regresa Pronto» (tráiler y rodaje).',
+      map_s3_d: 'Ron Roble, MDA Televisión, «El Caraqueño» y cortometraje «Regresa Pronto».',
       map_s4_t: 'Marca Personal y Divulgación en Mercadeo',
-      map_s4_d: 'Secuencia flotante de cápsulas verticales 9:16 con reproducción HD nativa y enlace directo a Instagram.',
+      map_s4_d: 'Secuencia flotante de piezas estratégicas con reproducción HD nativa y enlace directo a Instagram.',
       map_s5_t: 'Reconocimientos, Prensa Verificada y Formación',
       map_s5_d: 'Cannes Lions RHSA 2025 y mentoría 2026, enlaces de prensa seleccionados, visor de tesis UCAB, Maestría en Mercadeo IESA y Constancia UCV en PDF.',
       map_s6_t: 'Cierre Institucional y Contacto Directo',
@@ -428,16 +434,15 @@
   };
 
   /* ------------------------------------------------------------------------
-     3. CASE STUDIES DATASET (ALL REAL ARCHIVE MEDIA + JOURNALISTIC COPY)
+     3. CASE STUDIES DATASET (ALL REAL ARCHIVE MEDIA · ZERO DUPLICATES)
      ------------------------------------------------------------------------ */
   const CASE_STUDIES = [
     {
       id: 'ron-roble',
       num: '01',
       category: 'brand',
-      cover: MEDIA.ronPhoto1,
-      coverPos: 'center 42%',
-      formats: ['5× 9:16 Reels', '3 Campaign Photos'],
+      cover: MEDIA.ronCoverHorizontal,
+      coverPos: 'center center',
       en: {
         title: 'Ron Roble — Brigadeiro Roble',
         subtitle: 'Co-Branding & Strategic Marketing Experience',
@@ -448,20 +453,19 @@
         metrics: [
           { value: '+20%', label: 'Direct Conversion Lift' },
           { value: '2', label: 'Prestige Brands Allied' },
-          { value: '5× 9:16', label: 'Official Campaign Reels' },
         ],
         mediaLayout: 'reels-5-plus-photos',
         reels: [
-          { title: 'Behind the Strategy: Ron Roble × Mónica Gentil', slot: '9:16 CASE BREAKDOWN · 01/05', duration: '01:34', img: MEDIA.ronPoster1, videoSrc: MEDIA.ronVid1 },
-          { title: '«Sweet & Robust» — Father’s Day Edition Launch', slot: '9:16 CAMPAIGN REEL · 02/05', duration: '00:35', img: MEDIA.ronPoster2, videoSrc: MEDIA.ronVid2 },
-          { title: 'Mónica Gentil — Fine Pastry & Rum Pairing', slot: '9:16 PAIRING STORY · 03/05', duration: '00:50', img: MEDIA.ronPoster3, videoSrc: MEDIA.ronVid3 },
-          { title: 'Official Father’s Day Limited Gift Box', slot: '9:16 PRODUCT LAUNCH · 04/05', duration: '00:57', img: MEDIA.ronPoster4, videoSrc: MEDIA.ronVid4 },
-          { title: 'Vista Alegre — VIP Evening Marketing Experience', slot: '9:16 EVENT RECAP · 05/05', duration: '01:34', img: MEDIA.ronPoster5, videoSrc: MEDIA.ronVid5 },
+          { title: 'Behind the Strategy: Ron Roble × Mónica Gentil', img: MEDIA.ronPoster1, videoSrc: MEDIA.ronVid1 },
+          { title: '«Sweet & Robust» — Father’s Day Edition Launch', img: MEDIA.ronPoster2, videoSrc: MEDIA.ronVid2 },
+          { title: 'Mónica Gentil — Fine Pastry & Rum Pairing', img: MEDIA.ronPoster3, videoSrc: MEDIA.ronVid3 },
+          { title: 'Official Father’s Day Limited Gift Box', img: MEDIA.ronPoster4, videoSrc: MEDIA.ronVid4 },
+          { title: 'Vista Alegre — VIP Evening Marketing Experience', img: MEDIA.ronPoster5, videoSrc: MEDIA.ronVid5 },
         ],
         photos: [
-          { label: 'Editorial Product Key Visual — Ron Roble Maestro', img: MEDIA.ronPhoto1, pos: 'center 55%' },
-          { label: 'Father’s Day Product Staging & Packaging', img: MEDIA.ronPhoto2, pos: 'center 55%' },
-          { label: 'Mónica Gentil (Fine Pastry Specialist) at Vista Alegre VIP Evening', img: MEDIA.ronPhoto3, pos: 'center 28%' },
+          { alt: 'Ron Roble Maestro — Editorial Product Photography', img: MEDIA.ronPhoto1, pos: 'center 55%' },
+          { alt: 'Father’s Day Product Staging & Packaging', img: MEDIA.ronPhoto2, pos: 'center 55%' },
+          { alt: 'Mónica Gentil at Vista Alegre VIP Evening', img: MEDIA.ronPhoto3, pos: 'center 28%' },
         ],
       },
       es: {
@@ -474,20 +478,19 @@
         metrics: [
           { value: '+20 %', label: 'Incremento en conversión directa' },
           { value: '2', label: 'Marcas de prestigio aliadas' },
-          { value: '5× 9:16', label: 'Reels oficiales de campaña' },
         ],
         mediaLayout: 'reels-5-plus-photos',
         reels: [
-          { title: 'Detrás de la estrategia: Ron Roble × Mónica Gentil', slot: '9:16 ANÁLISIS POR ALESSIA · 01/05', duration: '01:34', img: MEDIA.ronPoster1, videoSrc: MEDIA.ronVid1 },
-          { title: '«Dulce y robusto» — Lanzamiento Día del Padre', slot: '9:16 REEL DE CAMPAÑA · 02/05', duration: '00:35', img: MEDIA.ronPoster2, videoSrc: MEDIA.ronVid2 },
-          { title: 'Maridaje de alta gama con Mónica Gentil', slot: '9:16 MARIDAJE · 03/05', duration: '00:50', img: MEDIA.ronPoster3, videoSrc: MEDIA.ronVid3 },
-          { title: 'El mejor postre para papá — Edición limitada', slot: '9:16 LANZAMIENTO · 04/05', duration: '00:57', img: MEDIA.ronPoster4, videoSrc: MEDIA.ronVid4 },
-          { title: 'Vista Alegre — Cobertura de la velada VIP', slot: '9:16 EVENTO EN VIVO · 05/05', duration: '01:34', img: MEDIA.ronPoster5, videoSrc: MEDIA.ronVid5 },
+          { title: 'Detrás de la estrategia: Ron Roble × Mónica Gentil', img: MEDIA.ronPoster1, videoSrc: MEDIA.ronVid1 },
+          { title: '«Dulce y robusto» — Lanzamiento Día del Padre', img: MEDIA.ronPoster2, videoSrc: MEDIA.ronVid2 },
+          { title: 'Maridaje de alta gama con Mónica Gentil', img: MEDIA.ronPoster3, videoSrc: MEDIA.ronVid3 },
+          { title: 'El mejor postre para papá — Edición limitada', img: MEDIA.ronPoster4, videoSrc: MEDIA.ronVid4 },
+          { title: 'Vista Alegre — Cobertura de la velada VIP', img: MEDIA.ronPoster5, videoSrc: MEDIA.ronVid5 },
         ],
         photos: [
-          { label: 'Fotografía editorial de producto — Ron Roble Maestro', img: MEDIA.ronPhoto1, pos: 'center 55%' },
-          { label: 'Puesta en escena y empaque del Día del Padre', img: MEDIA.ronPhoto2, pos: 'center 55%' },
-          { label: 'Mónica Gentil, referente de pastelería de alta gama, en la velada VIP de Vista Alegre', img: MEDIA.ronPhoto3, pos: 'center 28%' },
+          { alt: 'Fotografía editorial de producto — Ron Roble Maestro', img: MEDIA.ronPhoto1, pos: 'center 55%' },
+          { alt: 'Puesta en escena y empaque del Día del Padre', img: MEDIA.ronPhoto2, pos: 'center 55%' },
+          { alt: 'Mónica Gentil en la velada VIP de Vista Alegre', img: MEDIA.ronPhoto3, pos: 'center 28%' },
         ],
       },
     },
@@ -495,9 +498,8 @@
       id: 'mda-tv',
       num: '02',
       category: 'tv',
-      cover: MEDIA.mdaHero,
+      cover: MEDIA.mdaCover,
       coverPos: 'center center',
-      formats: ['Televisión Streaming', '16:9 Official Reel'],
       youtubeUrl: 'https://www.youtube.com/@mdatelevision/videos',
       en: {
         title: 'MDA Televisión',
@@ -511,18 +513,13 @@
           { value: '+25%', label: 'Sponsorship Revenue Growth' },
           { value: 'VP', label: 'Executive Vice President' },
         ],
-        mediaLayout: 'trailer-16x9-plus-stills',
-        trailer: {
-          title: 'MDA Televisión — Official Streaming Channel Reel',
-          slot: '16:9 HORIZONTAL · OFFICIAL CHANNEL REEL',
-          duration: '10:13',
-          img: MEDIA.mdaHero,
-          videoSrc: MEDIA.mdaVideo,
-        },
-        photos: [
-          { label: 'MDA Televisión — «La Televisión del Futuro»', img: MEDIA.mdaStill1, pos: 'center center' },
-          { label: 'Alessia Iachini On-Air Hosting for MDA Televisión', img: MEDIA.mdaStill2, pos: 'center 20%' },
-          { label: 'Special Interview with Emmanuel — MDA Televisión', img: MEDIA.mdaStill3, pos: 'center 22%' },
+        mediaLayout: 'video-16x9-only',
+        videos: [
+          {
+            title: 'MDA Televisión — Official Streaming Channel Reel',
+            img: MEDIA.mdaVideoPoster,
+            videoSrc: MEDIA.mdaVideo,
+          },
         ],
       },
       es: {
@@ -537,18 +534,13 @@
           { value: '+25 %', label: 'Incremento en acuerdos de patrocinio' },
           { value: 'VP', label: 'Vicepresidenta Ejecutiva' },
         ],
-        mediaLayout: 'trailer-16x9-plus-stills',
-        trailer: {
-          title: 'MDA Televisión — Video Oficial del Canal Streaming',
-          slot: '16:9 HORIZONTAL · VIDEO OFICIAL',
-          duration: '10:13',
-          img: MEDIA.mdaHero,
-          videoSrc: MEDIA.mdaVideo,
-        },
-        photos: [
-          { label: 'MDA Televisión — «La Televisión del Futuro»', img: MEDIA.mdaStill1, pos: 'center center' },
-          { label: 'Conducción en cámara para MDA Televisión', img: MEDIA.mdaStill2, pos: 'center 20%' },
-          { label: 'Entrevista especial con Emmanuel — MDA Televisión', img: MEDIA.mdaStill3, pos: 'center 22%' },
+        mediaLayout: 'video-16x9-only',
+        videos: [
+          {
+            title: 'MDA Televisión — Video Oficial del Canal Streaming',
+            img: MEDIA.mdaVideoPoster,
+            videoSrc: MEDIA.mdaVideo,
+          },
         ],
       },
     },
@@ -558,7 +550,6 @@
       category: 'tv',
       cover: MEDIA.carCoverLogo,
       coverPos: 'center 32%',
-      formats: ['16:9 Intro Video', '5 Studio Photos'],
       youtubeUrl: 'https://www.youtube.com/@elcaraquenove',
       en: {
         title: '«El Caraqueño»',
@@ -572,22 +563,22 @@
           { value: '+150K', label: 'Organic Digital Impressions' },
           { value: '11+ Stars', label: 'National & Global Interviews' },
         ],
-        mediaLayout: 'caraqueno-photo-showcase',
-        trailer: {
-          title: '«El Caraqueño» — Official Introduction & Pitch Presentation',
-          slot: '16:9 HORIZONTAL · OFFICIAL INTRO VIDEO',
-          duration: '04:34',
-          img: MEDIA.carIntroPoster,
-          videoSrc: MEDIA.carIntroVid,
-        },
-        heroPhotos: [
-          { label: 'Official Brand Campaign Portrait — «El Caraqueño»', img: MEDIA.carLogoPortrait, pos: 'center 18%' },
-          { label: 'Executive Hosting Desk & Studio Microphone', img: MEDIA.carStudioMic, pos: 'center 16%' },
+        mediaLayout: 'caraqueno-videos-plus-photos',
+        videos: [
+          {
+            title: '«El Caraqueño» — Official Show Opening (00:30)',
+            img: MEDIA.carMacarenaPoster,
+            videoSrc: MEDIA.carMacarenaVid,
+          },
+          {
+            title: '«El Caraqueño» — Pitch Presentation',
+            img: MEDIA.carIntroPoster,
+            videoSrc: MEDIA.carIntroVid,
+          },
         ],
-        btsPhotos: [
-          { label: 'Broadcast Camera & Green-Screen Chroma Set', img: MEDIA.carOnSetCam, pos: 'center 38%' },
-          { label: 'Live Studio Production Monitor View', img: MEDIA.carChromaMonitor, pos: 'center 36%' },
-          { label: 'Multiplatform Brand Identity Shoot — «El Caraqueño»', img: MEDIA.carLogoSeated, pos: 'center 28%' },
+        photos: [
+          { alt: 'Broadcast Camera & Green-Screen Chroma Set', img: MEDIA.carOnSetCam, pos: 'center 32%' },
+          { alt: 'Live Studio Production Monitor View', img: MEDIA.carChromaMonitor, pos: 'center 34%' },
         ],
       },
       es: {
@@ -602,22 +593,22 @@
           { value: '+150.000', label: 'Impresiones orgánicas digitales' },
           { value: '11+ Figuras', label: 'Entrevistas nacionales e internacionales' },
         ],
-        mediaLayout: 'caraqueno-photo-showcase',
-        trailer: {
-          title: '«El Caraqueño» — Video de Introducción y Presentación Oficial',
-          slot: '16:9 HORIZONTAL · VIDEO DE INTRODUCCIÓN',
-          duration: '04:34',
-          img: MEDIA.carIntroPoster,
-          videoSrc: MEDIA.carIntroVid,
-        },
-        heroPhotos: [
-          { label: 'Retrato oficial de marca — «El Caraqueño»', img: MEDIA.carLogoPortrait, pos: 'center 18%' },
-          { label: 'Conducción ejecutiva y micrófono de estudio', img: MEDIA.carStudioMic, pos: 'center 16%' },
+        mediaLayout: 'caraqueno-videos-plus-photos',
+        videos: [
+          {
+            title: '«El Caraqueño» — Intro Oficial del Programa (00:30)',
+            img: MEDIA.carMacarenaPoster,
+            videoSrc: MEDIA.carMacarenaVid,
+          },
+          {
+            title: '«El Caraqueño» — Presentación Oficial (Pitch)',
+            img: MEDIA.carIntroPoster,
+            videoSrc: MEDIA.carIntroVid,
+          },
         ],
-        btsPhotos: [
-          { label: 'Grabación en set chroma con cámara profesional', img: MEDIA.carOnSetCam, pos: 'center 38%' },
-          { label: 'Monitoreo técnico de producción en estudio', img: MEDIA.carChromaMonitor, pos: 'center 36%' },
-          { label: 'Sesión editorial de identidad — «El Caraqueño»', img: MEDIA.carLogoSeated, pos: 'center 28%' },
+        photos: [
+          { alt: 'Grabación en set chroma con cámara profesional', img: MEDIA.carOnSetCam, pos: 'center 32%' },
+          { alt: 'Monitoreo técnico de producción en estudio', img: MEDIA.carChromaMonitor, pos: 'center 34%' },
         ],
       },
     },
@@ -627,7 +618,6 @@
       category: 'film',
       cover: MEDIA.filmMonitor,
       coverPos: 'center 34%',
-      formats: ['16:9 Official Trailer', '3 On-Set Stills', 'Press'],
       en: {
         title: 'Short Film «Regresa Pronto»',
         subtitle: 'Independent Cinema Production',
@@ -641,17 +631,16 @@
           { value: 'Festival', label: 'Official PR Circuit' },
         ],
         mediaLayout: 'film-poster-still-trailer-press',
-        trailer: {
-          title: '«Regresa Pronto» — Official Short Film Teaser Trailer',
-          slot: '16:9 HORIZONTAL · OFFICIAL TRAILER',
-          duration: '00:45',
-          img: MEDIA.filmTrailerPoster,
-          videoSrc: MEDIA.filmTrailerVid,
-        },
+        videos: [
+          {
+            title: '«Regresa Pronto» — Official Short Film Teaser Trailer',
+            img: MEDIA.filmTrailerPoster,
+            videoSrc: MEDIA.filmTrailerVid,
+          },
+        ],
         stills: [
-          { label: 'On-Set Executive Producer Portrait', img: MEDIA.filmPortrait, pos: 'center 22%', vertical: true },
-          { label: 'Crew Reviewing Cinema Monitor On-Set', img: MEDIA.filmMonitor, pos: 'center 30%', vertical: false },
-          { label: 'Camera Unit & Lighting Production Behind the Scenes', img: MEDIA.filmCamera, pos: 'center 28%', vertical: false },
+          { alt: 'On-Set Executive Producer Portrait', img: MEDIA.filmPortrait, pos: 'center 22%' },
+          { alt: 'Camera Unit & Lighting Production Behind the Scenes', img: MEDIA.filmCamera, pos: 'center 28%' },
         ],
         pressLinks: [
           {
@@ -674,17 +663,16 @@
           { value: 'Festivales', label: 'Gira y relaciones públicas' },
         ],
         mediaLayout: 'film-poster-still-trailer-press',
-        trailer: {
-          title: '«Regresa Pronto» — Tráiler Oficial del Cortometraje',
-          slot: '16:9 HORIZONTAL · TRÁILER OFICIAL',
-          duration: '00:45',
-          img: MEDIA.filmTrailerPoster,
-          videoSrc: MEDIA.filmTrailerVid,
-        },
+        videos: [
+          {
+            title: '«Regresa Pronto» — Tráiler Oficial del Cortometraje',
+            img: MEDIA.filmTrailerPoster,
+            videoSrc: MEDIA.filmTrailerVid,
+          },
+        ],
         stills: [
-          { label: 'Retrato en set — Producción ejecutiva', img: MEDIA.filmPortrait, pos: 'center 22%', vertical: true },
-          { label: 'Equipo técnico revisando monitor en rodaje', img: MEDIA.filmMonitor, pos: 'center 30%', vertical: false },
-          { label: 'Unidad de cámara y dirección en set', img: MEDIA.filmCamera, pos: 'center 28%', vertical: false },
+          { alt: 'Retrato en set — Producción ejecutiva', img: MEDIA.filmPortrait, pos: 'center 22%' },
+          { alt: 'Unidad de cámara y dirección en set', img: MEDIA.filmCamera, pos: 'center 28%' },
         ],
         pressLinks: [
           {
@@ -698,72 +686,36 @@
   ];
 
   /* ------------------------------------------------------------------------
-     4. SECTION 04 — MARKETING EDUCATION 9:16 REELS (4 REAL UPLOADED VIDEOS)
+     4. SECTION 04 — PERSONAL BRAND & MARKETING EDUCATION REELS (4 REAL VIDEOS)
      ------------------------------------------------------------------------ */
   const EDUCATION_REELS = [
     {
       id: 'edu-1',
       img: MEDIA.eduPoster1,
       videoSrc: MEDIA.eduVid1,
-      duration: '00:45',
-      en: {
-        tag: 'Personal Brand',
-        title: 'Building a Strategy & Marketing Community',
-        desc: 'How sharing field experience, clear answers, and disciplined frameworks turns ideas into tangible growth.',
-      },
-      es: {
-        tag: 'Marca Personal',
-        title: 'Construir una comunidad con criterio estratégico',
-        desc: 'Cómo compartir experiencia práctica, respuestas honestas y método profesional materializa resultados reales.',
-      },
+      en: { title: 'Building a Strategy & Marketing Community' },
+      es: { title: 'Construir una comunidad con criterio estratégico' },
     },
     {
       id: 'edu-2',
       img: MEDIA.eduPoster2,
       videoSrc: MEDIA.eduVid2,
-      duration: '01:37',
-      en: {
-        tag: 'Cannes Lions ’25',
-        title: 'Cannes Lions Reflections: FOMO, Creativity & Execution',
-        desc: 'Firsthand insights from Cannes Lions 2025 on creative consistency and why promising ideas fall short.',
-      },
-      es: {
-        tag: 'Cannes Lions ’25',
-        title: 'Cannes Lions: FOMO, creatividad y ejecución real',
-        desc: 'Reflexiones en primera persona desde Cannes Lions 2025 sobre la constancia y por qué fracasan las ideas sin método.',
-      },
+      en: { title: 'Cannes Lions Reflections: FOMO, Creativity & Execution' },
+      es: { title: 'Cannes Lions: FOMO, creatividad y ejecución real' },
     },
     {
       id: 'edu-3',
       img: MEDIA.eduPoster3,
       videoSrc: MEDIA.eduVid3,
-      duration: '01:25',
-      en: {
-        tag: 'Growth Strategy',
-        title: 'Marketing Is Not a Trick: Organic vs. Paid Strategy',
-        desc: 'Why enduring brands balance organic credibility with deliberate, well-structured paid media.',
-      },
-      es: {
-        tag: 'Estrategia',
-        title: 'El mercadeo no es un truco: orgánico frente a pauta',
-        desc: 'Por qué las marcas sostenibles equilibran la credibilidad orgánica con una inversión publicitaria planificada.',
-      },
+      en: { title: 'Marketing Is Not a Trick: Organic vs. Paid Strategy' },
+      es: { title: 'El mercadeo no es un truco: orgánico frente a pauta' },
     },
     {
       id: 'edu-4',
       img: MEDIA.eduPoster4,
       videoSrc: MEDIA.eduVid4,
-      duration: '00:45',
-      en: {
-        tag: 'Brand Strategy',
-        title: 'Does Marketing Really Sell? Strategy Over Noise',
-        desc: 'Dismantling common myths to focus strategic investment where it truly carries commercial weight.',
-      },
-      es: {
-        tag: 'Estrategia de Marca',
-        title: '¿El mercadeo realmente sirve para vender?',
-        desc: 'Desmontando mitos frecuentes para concentrar la estrategia donde genera verdadero peso comercial.',
-      },
+      en: { title: 'Does Marketing Really Sell? Strategy Over Noise' },
+      es: { title: '¿El mercadeo realmente sirve para vender?' },
     },
   ];
 
@@ -855,9 +807,6 @@
                   <svg viewBox="0 0 550 562"><use href="#brand-isotipo"></use></svg>
                 </span>
               </div>
-              <div class="case-format-pills">
-                ${cs.formats.map(f => `<span class="media-spec-tag">${f}</span>`).join('')}
-              </div>
             </div>
           </div>
           <div class="case-body">
@@ -907,7 +856,7 @@
     const track = $('#reels-track');
     if (!track) return;
 
-    // Seamless 2-copy loop for continuous left-to-right floating marquee
+    // Seamless 2-copy loop for continuous left-to-right floating marquee (clean video tiles — no gradient or text overlay)
     const items = [...EDUCATION_REELS, ...EDUCATION_REELS];
 
     track.innerHTML = items.map((r, loopIdx) => {
@@ -918,16 +867,8 @@
         <article class="reel-card" data-reel-idx="${origIdx}" style="--bob-i:${loopIdx % 4}" tabindex="${isDuplicate ? '-1' : '0'}" role="button" aria-label="${data.title}" ${isDuplicate ? 'aria-hidden="true"' : ''}>
           <img src="${r.img}" alt="${data.title}" decoding="async" />
           <div class="reel-overlay">
-            <div class="reel-top">
-              <span class="media-spec-tag">${data.tag}</span>
-              <span class="media-spec-tag">9:16 · ${r.duration}</span>
-            </div>
             <div class="reel-play-center" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg>
-            </div>
-            <div class="reel-bottom">
-              <h3>${data.title}</h3>
-              <p>${data.desc}</p>
             </div>
           </div>
         </article>
@@ -941,10 +882,8 @@
         const d = r[currentLang];
         openVideoModal({
           title: d.title,
-          kicker: `INSTAGRAM REEL · 9:16 VERTICAL · ${d.tag.toUpperCase()}`,
           poster: r.img,
           videoSrc: r.videoSrc,
-          duration: r.duration,
           vertical: true,
         });
       };
@@ -1022,12 +961,18 @@
       <div class="drawer-reel-9x16" data-play-reel="${ri}" tabindex="0" role="button" aria-label="${r.title}">
         <img src="${r.img}" alt="${r.title}" loading="lazy" />
         <div class="video-tile-overlay">
-          <span class="media-spec-tag">${r.slot}</span>
           <div class="reel-play-center"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg></div>
-          <div>
-            <strong style="font-size:0.86rem;display:block;line-height:1.25">${r.title}</strong>
-            <small style="opacity:0.84;font-size:0.72rem">${r.duration}</small>
-          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderWideVideoCardHTML(v, vi) {
+    return `
+      <div class="drawer-video-16x9" data-play-video="${vi}" tabindex="0" role="button" aria-label="${v.title}">
+        <img src="${v.img}" alt="${v.title}" />
+        <div class="video-tile-overlay">
+          <div class="reel-play-center"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg></div>
         </div>
       </div>
     `;
@@ -1049,7 +994,6 @@
         <div>
           <div class="drawer-section-label">
             <span>${t.drawer_media_head}</span>
-            <span class="media-spec-tag media-spec-tag--light">5× 9:16 REELS + 3 ${currentLang === 'es' ? 'FOTOGRAFÍAS' : 'PHOTOS'}</span>
           </div>
           <div class="drawer-reels-3" style="margin-bottom:16px">
             ${c.reels.slice(0, 3).map((r, ri) => renderReelCardHTML(r, ri)).join('')}
@@ -1059,84 +1003,37 @@
           </div>
           <div class="drawer-photos-row">
             ${c.photos.map(ph => `
-              <div class="drawer-media-tile" style="aspect-ratio:4/5" data-lightbox-src="${ph.img}" data-lightbox-caption="${ph.label}">
-                <img src="${ph.img}" alt="${ph.label}" style="object-position:${ph.pos || 'center center'}" loading="lazy" />
-                <span class="about-photo-caption">${ph.label}</span>
+              <div class="drawer-media-tile" style="aspect-ratio:4/5" data-lightbox-src="${ph.img}">
+                <img src="${ph.img}" alt="${ph.alt}" style="object-position:${ph.pos || 'center center'}" loading="lazy" />
               </div>
             `).join('')}
           </div>
         </div>
       `;
-    } else if (c.mediaLayout === 'trailer-16x9-plus-stills') {
+    } else if (c.mediaLayout === 'video-16x9-only') {
       mediaHTML = `
         <div>
           <div class="drawer-section-label">
             <span>${t.drawer_media_head}</span>
-            <span class="media-spec-tag media-spec-tag--light">16:9 ${currentLang === 'es' ? 'TRÁILER + ESTUDIO' : 'REEL + STUDIO'}</span>
           </div>
-          ${c.pendingNote ? `
-            <div class="drawer-pending-banner" style="margin-bottom:18px">
-              <div>
-                <strong>${c.pendingNote.title}</strong>
-                <span>${c.pendingNote.desc}</span>
-              </div>
-              <span class="media-spec-tag media-spec-tag--light">${currentLang === 'es' ? 'EN ACTUALIZACIÓN' : 'ARCHIVE PENDING'}</span>
-            </div>
-          ` : ''}
-          <div class="drawer-video-16x9" data-play-trailer="true" style="margin-bottom:18px">
-            <img src="${c.trailer.img}" alt="${c.trailer.title}" />
-            <div class="video-tile-overlay">
-              <span class="media-spec-tag">${c.trailer.slot}</span>
-              <div class="reel-play-center"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg></div>
-              <div>
-                <strong style="font-size:1.05rem;display:block">${c.trailer.title}</strong>
-                <small style="opacity:0.82">${c.trailer.duration}</small>
-              </div>
-            </div>
-          </div>
-          <div class="drawer-photos-row">
-            ${c.photos.map(ph => `
-              <div class="drawer-media-tile" style="aspect-ratio:16/10" data-lightbox-src="${ph.img}" data-lightbox-caption="${ph.label}">
-                <img src="${ph.img}" alt="${ph.label}" style="object-position:${ph.pos || 'center center'}" loading="lazy" />
-                <span class="about-photo-caption">${ph.label}</span>
-              </div>
-            `).join('')}
+          <div class="drawer-videos-stack">
+            ${(c.videos || []).map((v, vi) => renderWideVideoCardHTML(v, vi)).join('')}
           </div>
         </div>
       `;
-    } else if (c.mediaLayout === 'caraqueno-photo-showcase') {
+    } else if (c.mediaLayout === 'caraqueno-videos-plus-photos') {
       mediaHTML = `
         <div>
           <div class="drawer-section-label">
             <span>${t.drawer_media_head}</span>
-            <span class="media-spec-tag media-spec-tag--light">16:9 ${currentLang === 'es' ? 'VIDEO INTRO + 5 FOTOS DE ESTUDIO' : 'INTRO VIDEO + 5 STUDIO PHOTOS'}</span>
           </div>
-          ${c.trailer ? `
-            <div class="drawer-video-16x9" data-play-trailer="true" style="margin-bottom:18px">
-              <img src="${c.trailer.img}" alt="${c.trailer.title}" />
-              <div class="video-tile-overlay">
-                <span class="media-spec-tag">${c.trailer.slot}</span>
-                <div class="reel-play-center"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg></div>
-                <div>
-                  <strong style="font-size:1.05rem;display:block">${c.trailer.title}</strong>
-                  <small style="opacity:0.82">${c.trailer.duration}</small>
-                </div>
-              </div>
-            </div>
-          ` : ''}
-          <div class="drawer-photos-2" style="margin-bottom:16px">
-            ${c.heroPhotos.map(ph => `
-              <div class="drawer-media-tile" style="aspect-ratio:4/5" data-lightbox-src="${ph.img}" data-lightbox-caption="${ph.label}">
-                <img src="${ph.img}" alt="${ph.label}" style="object-position:${ph.pos || 'center 18%'}" loading="lazy" />
-                <span class="about-photo-caption">${ph.label}</span>
-              </div>
-            `).join('')}
+          <div class="drawer-videos-stack" style="margin-bottom:18px">
+            ${(c.videos || []).map((v, vi) => renderWideVideoCardHTML(v, vi)).join('')}
           </div>
-          <div class="drawer-photos-row" style="margin-bottom:18px">
-            ${c.btsPhotos.map(ph => `
-              <div class="drawer-media-tile" style="aspect-ratio:3/4" data-lightbox-src="${ph.img}" data-lightbox-caption="${ph.label}">
-                <img src="${ph.img}" alt="${ph.label}" style="object-position:${ph.pos || 'center 25%'}" loading="lazy" />
-                <span class="about-photo-caption">${ph.label}</span>
+          <div class="drawer-photos-2">
+            ${(c.photos || []).map(ph => `
+              <div class="drawer-media-tile" style="aspect-ratio:3/4" data-lightbox-src="${ph.img}">
+                <img src="${ph.img}" alt="${ph.alt}" style="object-position:${ph.pos || 'center 22%'}" loading="lazy" />
               </div>
             `).join('')}
           </div>
@@ -1147,24 +1044,14 @@
         <div>
           <div class="drawer-section-label">
             <span>${t.drawer_media_head}</span>
-            <span class="media-spec-tag media-spec-tag--light">16:9 ${currentLang === 'es' ? 'TRÁILER OFICIAL + 3 STILLS + PRENSA' : 'OFFICIAL TRAILER + 3 STILLS + PRESS'}</span>
           </div>
-          <div class="drawer-video-16x9" data-play-trailer="true" style="margin-bottom:18px">
-            <img src="${c.trailer.img}" alt="${c.trailer.title}" />
-            <div class="video-tile-overlay">
-              <span class="media-spec-tag">${c.trailer.slot}</span>
-              <div class="reel-play-center"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg></div>
-              <div>
-                <strong style="font-size:1.05rem;display:block">${c.trailer.title}</strong>
-                <small style="opacity:0.82">${c.trailer.duration}</small>
-              </div>
-            </div>
+          <div class="drawer-videos-stack" style="margin-bottom:18px">
+            ${(c.videos || []).map((v, vi) => renderWideVideoCardHTML(v, vi)).join('')}
           </div>
-          <div class="drawer-film-stills" style="margin-bottom:18px">
+          <div class="drawer-photos-2" style="margin-bottom:18px">
             ${c.stills.map(st => `
-              <div class="drawer-media-tile" style="aspect-ratio:${st.vertical ? '3/4' : '4/3'}" data-lightbox-src="${st.img}" data-lightbox-caption="${st.label}">
-                <img src="${st.img}" alt="${st.label}" style="object-position:${st.pos || 'center 24%'}" loading="lazy" />
-                <span class="about-photo-caption">${st.label}</span>
+              <div class="drawer-media-tile" style="aspect-ratio:4/3" data-lightbox-src="${st.img}">
+                <img src="${st.img}" alt="${st.alt}" style="object-position:${st.pos || 'center 24%'}" loading="lazy" />
               </div>
             `).join('')}
           </div>
@@ -1214,7 +1101,7 @@
         ` : ''}
       </div>
 
-      <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px">
+      <div style="display:grid;grid-template-columns:repeat(${c.metrics.length},minmax(0,1fr));gap:14px">
         ${c.metrics.map(m => `
           <div class="research-metric-box">
             <strong>${m.value}</strong>
@@ -1236,10 +1123,8 @@
         const r = c.reels[Number(el.dataset.playReel)];
         openVideoModal({
           title: `${c.title} — ${r.title}`,
-          kicker: r.slot,
           poster: r.img,
           videoSrc: r.videoSrc,
-          duration: r.duration,
           vertical: true,
         });
       };
@@ -1249,19 +1134,22 @@
       });
     });
 
-    const trailerBtn = $('[data-play-trailer]', body);
-    if (trailerBtn && c.trailer) {
-      trailerBtn.addEventListener('click', () => {
+    $$('[data-play-video]', body).forEach(el => {
+      const launch = () => {
+        const v = c.videos?.[Number(el.dataset.playVideo)];
+        if (!v) return;
         openVideoModal({
-          title: c.trailer.title,
-          kicker: c.trailer.slot,
-          poster: c.trailer.img,
-          videoSrc: c.trailer.videoSrc,
-          duration: c.trailer.duration,
+          title: v.title,
+          poster: v.img,
+          videoSrc: v.videoSrc,
           vertical: false,
         });
+      };
+      el.addEventListener('click', launch);
+      el.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); launch(); }
       });
-    }
+    });
 
     wireLightboxTargets(body);
 
@@ -1282,7 +1170,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     CENTER MODALS (NATIVE HTML5 VIDEO PLAYER, FRAMELESS PHOTO LIGHTBOX, ETC.)
+     CENTER MODALS (CLEAN FRAMELESS VIDEO PLAYER & PURE PHOTO LIGHTBOX)
      ------------------------------------------------------------------------ */
   function stopActiveVideo() {
     clearInterval(videoTimer);
@@ -1313,18 +1201,15 @@
     }
   }
 
-  function openVideoModal({ title, kicker, poster, videoSrc, duration, vertical }) {
+  function openVideoModal({ title, poster, videoSrc, vertical }) {
     openModalById('video-modal');
 
-    $('#video-modal-kicker').textContent = kicker;
-    $('#video-modal-title').textContent = title;
-    $('#video-modal-duration').textContent = duration || '';
-
+    const modal = $('#video-modal');
     const stage = $('#video-stage');
     const videoEl = $('#video-player-el');
     const posterImg = $('#video-modal-poster');
-    const noteEl = $('#video-modal-note');
 
+    if (modal && title) modal.setAttribute('aria-label', title);
     stage.classList.toggle('is-vertical', Boolean(vertical));
 
     if (videoSrc && videoEl) {
@@ -1332,46 +1217,19 @@
       videoEl.poster = poster || '';
       videoEl.src = videoSrc;
       videoEl.load();
-      if (noteEl) {
-        noteEl.textContent = currentLang === 'en'
-          ? `Native HD video playback (${duration}) · Optimized for seamless desktop and mobile viewing.`
-          : `Reproducción nativa en alta definición (${duration}) · Optimizada para escritorio y dispositivos móviles.`;
-      }
       videoEl.play().catch(() => {});
     } else {
       stage.classList.remove('has-real-video');
-      if (posterImg) posterImg.src = poster || MEDIA.mdaHero;
-      const fill = $('#video-progress-fill');
-      const status = $('#video-status-label');
-      if (fill) fill.style.width = '0%';
-      if (status) {
-        status.textContent = currentLang === 'en'
-          ? 'Broadcast reel for MDA Televisión pending archive upload…'
-          : 'Tráiler oficial de MDA Televisión pendiente de incorporación al archivo…';
-      }
-      if (noteEl) {
-        noteEl.textContent = currentLang === 'en'
-          ? 'Media container ready — native playback activates automatically once the official MDA Televisión video is added.'
-          : 'Contenedor preparado — la reproducción nativa se activará en cuanto se incorpore el material oficial de MDA Televisión.';
-      }
-      let pct = 0;
-      videoTimer = setInterval(() => {
-        pct = pct >= 100 ? 0 : pct + 1.2;
-        if (fill) fill.style.width = `${pct}%`;
-      }, 140);
+      if (posterImg) posterImg.src = poster || MEDIA.mdaCover;
     }
   }
 
-  function openPhotoLightbox(src, caption) {
+  function openPhotoLightbox(src, altText) {
     const img = $('#photo-modal-img');
-    const cap = $('#photo-modal-caption');
-    const kicker = $('#photo-modal-kicker');
     if (img) {
       img.src = src;
-      img.alt = caption || 'Alessia Iachini — Editorial photograph';
+      img.alt = altText || 'Alessia Iachini';
     }
-    if (kicker) kicker.textContent = I18N[currentLang].photo_kicker;
-    if (cap) cap.textContent = caption || (currentLang === 'es' ? 'Archivo editorial — Alessia Iachini' : 'Editorial archive — Alessia Iachini');
     openModalById('photo-modal');
   }
 
@@ -1381,11 +1239,9 @@
       el.dataset.lightboxWired = '1';
       el.addEventListener('click', () => {
         const src = el.getAttribute('data-lightbox-src');
-        const cap =
-          (currentLang === 'es' ? el.getAttribute('data-lightbox-caption-es') : el.getAttribute('data-lightbox-caption-en')) ||
-          el.getAttribute('data-lightbox-caption') ||
-          '';
-        if (src) openPhotoLightbox(src, cap);
+        const innerImg = el.tagName === 'IMG' ? el : $('img', el);
+        const alt = innerImg?.getAttribute('alt') || '';
+        if (src) openPhotoLightbox(src, alt);
       });
     });
   }
@@ -1589,12 +1445,8 @@
       title: currentLang === 'en'
         ? 'Alessia Iachini — Cannes Lions RHSA 2025 Application Video'
         : 'Alessia Iachini — Video de Postulación a Cannes Lions RHSA 2025',
-      kicker: currentLang === 'en'
-        ? '16:9 HD VIDEO · CANNES LIONS APPLICATION'
-        : 'VIDEO HD 16:9 · POSTULACIÓN CANNES LIONS',
       poster: MEDIA.cannesAppPoster,
       videoSrc: MEDIA.cannesAppVideo,
-      duration: '01:39',
       vertical: false,
     });
 
@@ -1621,24 +1473,6 @@
     const pressTrack = $('#press-track');
     $('#press-prev')?.addEventListener('click', () => pressTrack?.scrollBy({ left: -350, behavior: 'smooth' }));
     $('#press-next')?.addEventListener('click', () => pressTrack?.scrollBy({ left: 350, behavior: 'smooth' }));
-
-    // UCAB Graduation 4-Photo Thumbnail Switcher (bilingual captions)
-    const ucabMainPhoto = $('#ucab-main-photo');
-    const ucabMainImg = $('#ucab-main-img');
-    $$('.ucab-thumb').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const src = btn.dataset.ucabSrc;
-        const capEn = btn.getAttribute('data-ucab-cap-en') || 'UCAB Graduation';
-        const capEs = btn.getAttribute('data-ucab-cap-es') || 'Graduación UCAB';
-        if (ucabMainImg && src) ucabMainImg.src = src;
-        if (ucabMainPhoto && src) {
-          ucabMainPhoto.setAttribute('data-lightbox-src', src);
-          ucabMainPhoto.setAttribute('data-lightbox-caption-en', capEn);
-          ucabMainPhoto.setAttribute('data-lightbox-caption-es', capEs);
-        }
-        $$('.ucab-thumb').forEach(b => b.classList.toggle('is-active', b === btn));
-      });
-    });
 
     // Wire all static lightbox photographs on the page
     wireLightboxTargets(document);

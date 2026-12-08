@@ -994,11 +994,7 @@ section[id] {
   align-items: center;
 }
 
-/* Desktop PC/TV: Single large prominent portrait (books) on left + clean info beside it */
-.about-mobile-only {
-  display: none !important;
-}
-
+/* Unified single prominent portrait on PC, Tablet, and Mobile */
 .about-media-stack {
   display: block;
 }
@@ -1018,10 +1014,6 @@ section[id] {
   width: 100%;
 }
 
-.about-photo-card--onset {
-  aspect-ratio: 4 / 5;
-}
-
 .about-photo-card img {
   width: 100%;
   height: 100%;
@@ -1038,58 +1030,6 @@ section[id] {
   display: flex;
   flex-direction: column;
   gap: 14px;
-}
-
-.about-lookbook-strip {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-}
-
-.lookbook-thumb {
-  position: relative;
-  border-radius: 14px;
-  overflow: hidden;
-  aspect-ratio: 3 / 4;
-  border: 1.5px solid var(--line-light);
-  background: var(--brand-mist);
-  cursor: zoom-in;
-  padding: 0;
-  transition: transform 0.35s var(--ease-expo), border-color 0.25s ease, box-shadow 0.35s ease;
-}
-
-.lookbook-thumb img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 14%;
-  transition: transform 0.6s var(--ease-expo);
-}
-
-.lookbook-thumb:hover {
-  transform: translateY(-3px);
-  border-color: var(--brand-cobalt);
-  box-shadow: 0 12px 24px rgba(5, 38, 153, 0.14);
-}
-
-.lookbook-thumb:hover img {
-  transform: scale(1.06);
-}
-
-.about-photo-caption {
-  position: absolute;
-  left: 14px;
-  bottom: 14px;
-  right: 14px;
-  font-size: 0.72rem;
-  font-weight: 500;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: #ffffff;
-  background: rgba(3, 6, 15, 0.62);
-  backdrop-filter: blur(8px);
-  padding: 8px 13px;
-  border-radius: 10px;
 }
 
 .about-copy {
@@ -1217,6 +1157,156 @@ section[id] {
   color: rgba(17, 106, 248, 0.12);
 }
 
+/* Strategic Services — 3 Pillars Architecture inside Section 01 */
+.services-block {
+  margin-top: clamp(46px, 5vw, 72px);
+  padding-top: clamp(36px, 4vw, 56px);
+  border-top: 1px solid var(--line-light-strong);
+}
+
+.services-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: clamp(24px, 3vw, 36px);
+}
+
+.services-heading {
+  font-size: clamp(1.65rem, 2.9vw, 2.5rem);
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  font-weight: 300;
+  color: var(--ink-dark);
+}
+
+.services-heading strong {
+  font-weight: 700;
+  color: var(--brand-primary);
+}
+
+.services-cta-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--bg-paper);
+  border: 1px solid var(--line-light-strong);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--brand-primary);
+  transition: transform 0.32s var(--ease-expo), background 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.32s ease;
+}
+
+.services-cta-link:hover {
+  background: var(--brand-primary);
+  color: #ffffff;
+  border-color: var(--brand-primary);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(5, 38, 153, 0.18);
+}
+
+.services-cta-link svg {
+  transition: transform 0.3s var(--ease-expo);
+}
+
+.services-cta-link:hover svg {
+  transform: translateX(4px);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.service-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: clamp(24px, 2.8vw, 34px);
+  border-radius: 24px;
+  background: var(--bg-paper);
+  border: 1px solid var(--line-light);
+  transition: transform 0.38s var(--ease-expo), border-color 0.3s ease, box-shadow 0.38s var(--ease-expo);
+  will-change: transform;
+}
+
+.service-card[data-reveal] {
+  transition:
+    opacity 0.82s var(--ease-expo) var(--delay, 0s),
+    transform 0.38s var(--ease-expo) 0s,
+    border-color 0.3s ease 0s,
+    box-shadow 0.38s var(--ease-expo) 0s;
+}
+
+.service-card[data-reveal].is-visible:hover,
+.service-card:hover {
+  z-index: 3;
+  transform: scale(1.032) translateY(-6px);
+  border-color: var(--brand-cobalt);
+  box-shadow: 0 26px 52px rgba(5, 38, 153, 0.12);
+}
+
+.service-pillar-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand-cobalt);
+  margin-bottom: 10px;
+}
+
+.service-title {
+  font-size: clamp(1.2rem, 1.65vw, 1.44rem);
+  font-weight: 700;
+  letter-spacing: -0.028em;
+  line-height: 1.2;
+  color: var(--brand-primary);
+}
+
+.service-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.service-detail-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ink-dark);
+}
+
+.service-detail p,
+.service-audience p {
+  font-size: 0.92rem;
+  font-weight: 300;
+  color: var(--ink-muted);
+  line-height: 1.62;
+}
+
+.service-audience {
+  margin-top: auto;
+  padding: 15px 16px;
+  border-radius: 16px;
+  background: var(--bg-light);
+  border: 1px solid var(--line-light);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.service-audience .service-detail-label {
+  color: var(--brand-primary);
+}
+
 /* ==========================================================================
    SECTION 03 — PORTFOLIO / SELECTED CASE STUDIES
    ========================================================================== */
@@ -1297,10 +1387,10 @@ section[id] {
 .case-media-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(3, 6, 15, 0.16) 0%, rgba(3, 6, 15, 0.05) 45%, rgba(3, 6, 15, 0.72) 100%);
+  background: transparent;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: flex-start;
   padding: 18px 20px;
 }
 
@@ -1344,12 +1434,6 @@ section[id] {
 .case-card:hover .case-hover-iso {
   opacity: 1;
   transform: scale(1) rotate(0deg);
-}
-
-.case-format-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
 }
 
 .case-body {
@@ -1616,60 +1700,33 @@ section[id] {
 .reel-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(3, 6, 15, 0.38) 0%, rgba(3, 6, 15, 0.06) 44%, rgba(3, 6, 15, 0.86) 100%);
+  background: transparent;
   padding: 16px;
   display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.reel-top {
-  display: flex;
-  justify-content: space-between;
   align-items: center;
-  gap: 6px;
-}
-
-.reel-top .media-spec-tag {
-  white-space: nowrap;
-  font-size: 0.62rem;
-  letter-spacing: 0.05em;
-  padding: 5px 9px;
+  justify-content: center;
 }
 
 .reel-play-center {
-  width: 56px;
-  height: 56px;
+  width: 58px;
+  height: 58px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.94);
   color: var(--brand-primary);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  align-self: center;
-  transition: transform 0.35s var(--ease-expo), background 0.3s ease;
+  box-shadow: 0 12px 30px rgba(3, 6, 15, 0.34);
+  transition: transform 0.35s var(--ease-expo), background 0.3s ease, box-shadow 0.35s ease;
 }
 
-.reel-card:hover .reel-play-center {
+.reel-card:hover .reel-play-center,
+.drawer-reel-9x16:hover .reel-play-center,
+.drawer-video-16x9:hover .reel-play-center {
   transform: scale(1.12);
   background: var(--brand-cyan);
   color: var(--brand-black);
-}
-
-.reel-bottom h3 {
-  font-size: 1.05rem;
-  font-weight: 600;
-  line-height: 1.3;
-  letter-spacing: -0.02em;
-  color: #ffffff;
-  margin-bottom: 6px;
-}
-
-.reel-bottom p {
-  font-size: 0.78rem;
-  color: var(--brand-mist);
-  opacity: 0.86;
-  line-height: 1.45;
+  box-shadow: 0 14px 34px rgba(32, 188, 237, 0.42);
 }
 
 /* Instagram Community Banner */
@@ -2703,12 +2760,19 @@ section[id] {
   max-width: 66.66%;
 }
 
+.drawer-videos-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
 .drawer-video-16x9 {
   position: relative;
   aspect-ratio: 16 / 9;
   border-radius: 20px;
   overflow: hidden;
   background: #0a1022;
+  border: 1px solid var(--line-light);
   cursor: pointer;
 }
 
@@ -2794,12 +2858,41 @@ section[id] {
 .video-tile-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(3, 6, 15, 0.25) 0%, rgba(3, 6, 15, 0.12) 48%, rgba(3, 6, 15, 0.82) 100%);
+  background: transparent;
   padding: 16px;
   display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  align-items: center;
+  justify-content: center;
   color: #ffffff;
+}
+
+/* UCAB 2x2 Unique Graduation Grid (Zero Repeated Thumbnails) */
+.ucab-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  height: 100%;
+}
+
+.ucab-grid-tile {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  background: var(--brand-mist);
+  cursor: zoom-in;
+}
+
+.ucab-grid-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  transition: transform 0.65s var(--ease-expo);
+}
+
+.ucab-grid-tile:hover img {
+  transform: scale(1.05);
 }
 
 /* Generic Center Modal (Video Player, Photo Lightbox, Research, CV, Sitemap) */
@@ -2865,7 +2958,7 @@ section[id] {
   border-color: var(--brand-cyan);
 }
 
-/* Frameless Video Lightbox (Zero Black Modal Frame — Matches Photo Lightbox) */
+/* Frameless Video Lightbox (Zero Black Modal Frame, Zero Gradient, Zero Info Overlay) */
 .center-modal.video-modal--frameless {
   background: transparent;
   border: none;
@@ -2914,19 +3007,6 @@ section[id] {
   display: none;
 }
 
-.video-lightbox-overlay {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 2;
-  padding: 48px 24px 58px;
-  background: linear-gradient(180deg, rgba(6, 10, 18, 0) 0%, rgba(6, 10, 18, 0.28) 46%, rgba(6, 10, 18, 0.62) 100%);
-  color: #ffffff;
-  line-height: 1.35;
-  pointer-events: none;
-}
-
 .video-fallback-wrap {
   position: relative;
   width: 100%;
@@ -2937,36 +3017,9 @@ section[id] {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.72;
 }
 
-.video-stage-hud {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 20px;
-  background: linear-gradient(180deg, rgba(6, 10, 18, 0.32) 0%, transparent 45%, rgba(6, 10, 18, 0.62) 100%);
-}
-
-.video-progress-bar {
-  width: 100%;
-  height: 4px;
-  border-radius: 4px;
-  background: rgba(255, 255, 255, 0.24);
-  overflow: hidden;
-  margin-bottom: 12px;
-}
-
-.video-progress-fill {
-  height: 100%;
-  width: 0%;
-  background: linear-gradient(90deg, var(--brand-cobalt), var(--brand-cyan));
-  transition: width 0.2s linear;
-}
-
-/* Frameless Enlarged Photo Lightbox (No black frame box, soft bottom gradient + caption) */
+/* Frameless Enlarged Photo Lightbox (Pure Photo — Zero Gradient or Text Overlay) */
 .center-modal.photo-modal--frameless {
   background: transparent;
   border: none;
@@ -3022,37 +3075,6 @@ section[id] {
   background: #ffffff;
   color: #0a0d14;
   transform: scale(1.08);
-}
-
-.photo-lightbox-overlay {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 2;
-  padding: 56px 26px 22px;
-  background: linear-gradient(180deg, rgba(6, 10, 18, 0) 0%, rgba(6, 10, 18, 0.28) 46%, rgba(6, 10, 18, 0.62) 100%);
-  color: #ffffff;
-  line-height: 1.35;
-  pointer-events: none;
-}
-
-.photo-lightbox-kicker {
-  display: block;
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.8);
-  margin-bottom: 4px;
-}
-
-.photo-lightbox-caption {
-  font-size: clamp(0.95rem, 1.4vw, 1.15rem);
-  font-weight: 500;
-  letter-spacing: -0.015em;
-  color: #ffffff;
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.38);
 }
 
 /* Floating Sitemap Architecture Guide Pill (For Luis) */
@@ -3204,29 +3226,22 @@ section[id] {
   .contact-grid {
     grid-template-columns: 1fr;
   }
-  /* Mobile & tablet keep the full studio portrait gallery (without duplicate black blazer) */
-  .about-mobile-only {
-    display: block !important;
-  }
-  .about-lookbook-strip.about-mobile-only {
-    display: grid !important;
-  }
-  .about-media-stack {
-    display: grid;
-    grid-template-columns: 1fr 0.82fr;
-    gap: 14px;
-    align-items: end;
-  }
   .about-photo-card--tall {
-    aspect-ratio: 3 / 4;
-    max-height: none;
+    max-width: 460px;
+    aspect-ratio: 4 / 5;
+    max-height: 540px;
+  }
+  .services-grid {
+    grid-template-columns: 1fr;
   }
   /* Keep dark aura glow visibly alive on touch screens */
   .aura-cursor-glow {
     opacity: 0.88;
   }
   .impact-card[data-reveal].is-visible:active,
-  .impact-card:active {
+  .impact-card:active,
+  .service-card[data-reveal].is-visible:active,
+  .service-card:active {
     transform: scale(1.03) translateY(-4px);
     border-color: var(--brand-cobalt);
   }
@@ -3262,6 +3277,7 @@ section[id] {
     grid-template-columns: 1fr;
   }
   .impact-modules,
+  .services-grid,
   .cases-grid,
   .drawer-meta-grid,
   .drawer-reels-3,
@@ -3283,8 +3299,9 @@ section[id] {
     min-height: 280px;
     aspect-ratio: 4 / 4.5;
   }
-  .about-media-stack {
-    grid-template-columns: 1fr 1fr;
+  .about-photo-card--tall {
+    max-width: 100%;
+    max-height: 480px;
   }
   /* Lively left-to-right floating reels on phones */
   .reels-track {
