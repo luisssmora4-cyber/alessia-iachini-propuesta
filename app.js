@@ -36,12 +36,17 @@
     ronVid5: 'assets/video/ron-05-vista-alegre-evento.mp4',
     ronPoster5: 'assets/img/posters/poster-ron-05.jpg',
 
-    // Folder 04: Case 02 — MDA Televisión (Drive folder currently empty — editorial placeholders)
-    mdaHero: 'https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=1200&q=85',
-    mdaStill1: 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=1100&q=85',
-    mdaStill2: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1100&q=85',
+    // Folder 04: Case 02 — MDA Televisión (Real Official Channel Video + Curated Broadcast Stills)
+    mdaHero: 'assets/img/posters/poster-mda-reel.jpg',
+    mdaVideo: 'assets/video/mda-television-reel.mp4',
+    mdaStill1: 'assets/img/mda-still-01-logo.jpg',
+    mdaStill2: 'assets/img/mda-still-02-alessia-mic.jpg',
+    mdaStill3: 'assets/img/mda-still-03-emmanuel.jpg',
 
-    // Folder 05: Case 03 — El Caraqueño (5 Real Studio & Chroma Set Photos)
+    // Folder 05: Case 03 — El Caraqueño (Zoomed IMG_6674 Logo Cover + Official Intro Video + 5 Studio Photos)
+    carCoverLogo: 'assets/img/caraqueno-cover-logo.jpg',
+    carIntroVid: 'assets/video/el-caraqueno-intro.mp4',
+    carIntroPoster: 'assets/img/posters/poster-caraqueno-intro.jpg',
     carOnSetCam: 'assets/img/caraqueno-01-camara-set.jpg',
     carLogoPortrait: 'assets/img/caraqueno-02-logo-retrato.jpg',
     carLogoSeated: 'assets/img/caraqueno-03-logo-sentada.jpg',
@@ -492,7 +497,8 @@
       category: 'tv',
       cover: MEDIA.mdaHero,
       coverPos: 'center center',
-      formats: ['Televisión Streaming', 'Executive Direction'],
+      formats: ['Televisión Streaming', '16:9 Official Reel'],
+      youtubeUrl: 'https://www.youtube.com/@mdatelevision/videos',
       en: {
         title: 'MDA Televisión',
         subtitle: 'Streaming Television',
@@ -506,21 +512,17 @@
           { value: 'VP', label: 'Executive Vice President' },
         ],
         mediaLayout: 'trailer-16x9-plus-stills',
-        pendingNote: {
-          title: 'MDA Televisión Streaming Archive Pending',
-          desc: 'Official programming reel and studio stills for MDA Televisión will be published here once uploaded to the project archive.',
-        },
         trailer: {
           title: 'MDA Televisión — Official Streaming Channel Reel',
-          slot: '16:9 HORIZONTAL REEL · ARCHIVE PENDING',
-          duration: 'Pending',
+          slot: '16:9 HORIZONTAL · OFFICIAL CHANNEL REEL',
+          duration: '10:13',
           img: MEDIA.mdaHero,
-          videoSrc: null,
+          videoSrc: MEDIA.mdaVideo,
         },
         photos: [
-          { label: 'Streaming Control Room Reference', img: MEDIA.mdaStill1, pos: 'center center' },
-          { label: 'Television Studio Direction Reference', img: MEDIA.mdaStill2, pos: 'center center' },
-          { label: 'On-Air Production Reference', img: MEDIA.mdaHero, pos: 'center center' },
+          { label: 'MDA Televisión — «La Televisión del Futuro»', img: MEDIA.mdaStill1, pos: 'center center' },
+          { label: 'Alessia Iachini On-Air Hosting for MDA Televisión', img: MEDIA.mdaStill2, pos: 'center 20%' },
+          { label: 'Special Interview with Emmanuel — MDA Televisión', img: MEDIA.mdaStill3, pos: 'center 22%' },
         ],
       },
       es: {
@@ -536,21 +538,17 @@
           { value: 'VP', label: 'Vicepresidenta Ejecutiva' },
         ],
         mediaLayout: 'trailer-16x9-plus-stills',
-        pendingNote: {
-          title: 'Archivo audiovisual de MDA Televisión en actualización',
-          desc: 'El tráiler 16:9 de la programación y las fotografías oficiales de estudio se incorporarán en cuanto se carguen al archivo del proyecto.',
-        },
         trailer: {
-          title: 'MDA Televisión — Tráiler Oficial del Canal Streaming',
-          slot: '16:9 TRÁILER HORIZONTAL · PENDIENTE',
-          duration: 'Pendiente',
+          title: 'MDA Televisión — Video Oficial del Canal Streaming',
+          slot: '16:9 HORIZONTAL · VIDEO OFICIAL',
+          duration: '10:13',
           img: MEDIA.mdaHero,
-          videoSrc: null,
+          videoSrc: MEDIA.mdaVideo,
         },
         photos: [
-          { label: 'Referencia de sala técnica de transmisión', img: MEDIA.mdaStill1, pos: 'center center' },
-          { label: 'Referencia de dirección de estudio', img: MEDIA.mdaStill2, pos: 'center center' },
-          { label: 'Referencia de operación televisiva', img: MEDIA.mdaHero, pos: 'center center' },
+          { label: 'MDA Televisión — «La Televisión del Futuro»', img: MEDIA.mdaStill1, pos: 'center center' },
+          { label: 'Conducción en cámara para MDA Televisión', img: MEDIA.mdaStill2, pos: 'center 20%' },
+          { label: 'Entrevista especial con Emmanuel — MDA Televisión', img: MEDIA.mdaStill3, pos: 'center 22%' },
         ],
       },
     },
@@ -558,9 +556,10 @@
       id: 'el-caraqueno',
       num: '03',
       category: 'tv',
-      cover: MEDIA.carOnSetCam,
-      coverPos: 'center 42%',
-      formats: ['5 Studio & Set Photos', 'TV & Digital Format'],
+      cover: MEDIA.carCoverLogo,
+      coverPos: 'center 32%',
+      formats: ['16:9 Intro Video', '5 Studio Photos'],
+      youtubeUrl: 'https://www.youtube.com/@elcaraquenove',
       en: {
         title: '«El Caraqueño»',
         subtitle: 'Digital Cultural Agenda → Flagship TV Program',
@@ -574,6 +573,13 @@
           { value: '11+ Stars', label: 'National & Global Interviews' },
         ],
         mediaLayout: 'caraqueno-photo-showcase',
+        trailer: {
+          title: '«El Caraqueño» — Official Introduction & Pitch Presentation',
+          slot: '16:9 HORIZONTAL · OFFICIAL INTRO VIDEO',
+          duration: '04:34',
+          img: MEDIA.carIntroPoster,
+          videoSrc: MEDIA.carIntroVid,
+        },
         heroPhotos: [
           { label: 'Official Brand Campaign Portrait — «El Caraqueño»', img: MEDIA.carLogoPortrait, pos: 'center 18%' },
           { label: 'Executive Hosting Desk & Studio Microphone', img: MEDIA.carStudioMic, pos: 'center 16%' },
@@ -581,12 +587,8 @@
         btsPhotos: [
           { label: 'Broadcast Camera & Green-Screen Chroma Set', img: MEDIA.carOnSetCam, pos: 'center 38%' },
           { label: 'Live Studio Production Monitor View', img: MEDIA.carChromaMonitor, pos: 'center 36%' },
-          { label: 'Multiplatform Brand Identity Shoot', img: MEDIA.carLogoSeated, pos: 'center 18%' },
+          { label: 'Multiplatform Brand Identity Shoot — «El Caraqueño»', img: MEDIA.carLogoSeated, pos: 'center 28%' },
         ],
-        pendingVideoNote: {
-          title: 'Broadcast Video Clips Archive',
-          desc: 'All five official studio and behind-the-scenes photographs are live above. Selected television interview clips can be attached here upon archival upload.',
-        },
       },
       es: {
         title: '«El Caraqueño»',
@@ -601,6 +603,13 @@
           { value: '11+ Figuras', label: 'Entrevistas nacionales e internacionales' },
         ],
         mediaLayout: 'caraqueno-photo-showcase',
+        trailer: {
+          title: '«El Caraqueño» — Video de Introducción y Presentación Oficial',
+          slot: '16:9 HORIZONTAL · VIDEO DE INTRODUCCIÓN',
+          duration: '04:34',
+          img: MEDIA.carIntroPoster,
+          videoSrc: MEDIA.carIntroVid,
+        },
         heroPhotos: [
           { label: 'Retrato oficial de marca — «El Caraqueño»', img: MEDIA.carLogoPortrait, pos: 'center 18%' },
           { label: 'Conducción ejecutiva y micrófono de estudio', img: MEDIA.carStudioMic, pos: 'center 16%' },
@@ -608,12 +617,8 @@
         btsPhotos: [
           { label: 'Grabación en set chroma con cámara profesional', img: MEDIA.carOnSetCam, pos: 'center 38%' },
           { label: 'Monitoreo técnico de producción en estudio', img: MEDIA.carChromaMonitor, pos: 'center 36%' },
-          { label: 'Sesión editorial de identidad del programa', img: MEDIA.carLogoSeated, pos: 'center 18%' },
+          { label: 'Sesión editorial de identidad — «El Caraqueño»', img: MEDIA.carLogoSeated, pos: 'center 28%' },
         ],
-        pendingVideoNote: {
-          title: 'Archivo de cápsulas televisivas',
-          desc: 'Las cinco fotografías oficiales de estudio y rodaje en chroma ya forman parte de este archivo. Los fragmentos de entrevistas televisivas se incorporarán en la próxima actualización.',
-        },
       },
     },
     {
@@ -834,6 +839,7 @@
     if (!grid) return;
     const t = I18N[currentLang];
     const activeFilter = $('.filter-btn.is-active')?.dataset.filter || 'all';
+    const ytLabel = currentLang === 'es' ? 'Canal de YouTube' : 'YouTube Channel';
 
     grid.innerHTML = CASE_STUDIES.map((cs, idx) => {
       const c = cs[currentLang];
@@ -868,13 +874,25 @@
               `).join('')}
             </div>
             <div class="case-cta-row">
-              <span>${t.open_case}</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              <span class="case-cta-open">
+                <span>${t.open_case}</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </span>
+              ${cs.youtubeUrl ? `
+                <a class="case-yt-btn" href="${cs.youtubeUrl}" target="_blank" rel="noopener noreferrer" aria-label="${c.title} — ${ytLabel}">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 00-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 00.5 6.2 31.6 31.6 0 000 12a31.6 31.6 0 00.5 5.8 3.02 3.02 0 002.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 002.12-2.14A31.6 31.6 0 0024 12a31.6 31.6 0 00-.5-5.8zM9.75 15.52V8.48L15.82 12l-6.07 3.52z"/></svg>
+                  <span>${ytLabel} ↗</span>
+                </a>
+              ` : ''}
             </div>
           </div>
         </article>
       `;
     }).join('');
+
+    $$('.case-yt-btn', grid).forEach(link => {
+      link.addEventListener('click', e => e.stopPropagation());
+    });
 
     $$('.case-card', grid).forEach(card => {
       const open = () => openCaseDrawer(Number(card.dataset.caseIdx));
@@ -1091,8 +1109,21 @@
         <div>
           <div class="drawer-section-label">
             <span>${t.drawer_media_head}</span>
-            <span class="media-spec-tag media-spec-tag--light">5 ${currentLang === 'es' ? 'FOTOS DE ESTUDIO Y SET' : 'STUDIO & SET PHOTOS'}</span>
+            <span class="media-spec-tag media-spec-tag--light">16:9 ${currentLang === 'es' ? 'VIDEO INTRO + 5 FOTOS DE ESTUDIO' : 'INTRO VIDEO + 5 STUDIO PHOTOS'}</span>
           </div>
+          ${c.trailer ? `
+            <div class="drawer-video-16x9" data-play-trailer="true" style="margin-bottom:18px">
+              <img src="${c.trailer.img}" alt="${c.trailer.title}" />
+              <div class="video-tile-overlay">
+                <span class="media-spec-tag">${c.trailer.slot}</span>
+                <div class="reel-play-center"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg></div>
+                <div>
+                  <strong style="font-size:1.05rem;display:block">${c.trailer.title}</strong>
+                  <small style="opacity:0.82">${c.trailer.duration}</small>
+                </div>
+              </div>
+            </div>
+          ` : ''}
           <div class="drawer-photos-2" style="margin-bottom:16px">
             ${c.heroPhotos.map(ph => `
               <div class="drawer-media-tile" style="aspect-ratio:4/5" data-lightbox-src="${ph.img}" data-lightbox-caption="${ph.label}">
@@ -1109,15 +1140,6 @@
               </div>
             `).join('')}
           </div>
-          ${c.pendingVideoNote ? `
-            <div class="drawer-pending-banner">
-              <div>
-                <strong>${c.pendingVideoNote.title}</strong>
-                <span>${c.pendingVideoNote.desc}</span>
-              </div>
-              <span class="media-spec-tag media-spec-tag--light">TV &amp; DIGITAL</span>
-            </div>
-          ` : ''}
         </div>
       `;
     } else if (c.mediaLayout === 'film-poster-still-trailer-press') {
@@ -1162,6 +1184,8 @@
       `;
     }
 
+    const ytDrawerLabel = currentLang === 'es' ? 'Visitar canal oficial de YouTube' : 'Visit Official YouTube Channel';
+
     body.innerHTML = `
       <div>
         <span class="case-role">${c.subtitle}</span>
@@ -1180,6 +1204,14 @@
             <strong style="color:var(--brand-primary)">${c.metrics[0].value} · ${c.metrics[0].label}</strong>
           </div>
         </div>
+        ${cs.youtubeUrl ? `
+          <div class="drawer-yt-row">
+            <a class="case-yt-btn" href="${cs.youtubeUrl}" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3.02 3.02 0 00-2.12-2.14C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.38.56A3.02 3.02 0 00.5 6.2 31.6 31.6 0 000 12a31.6 31.6 0 00.5 5.8 3.02 3.02 0 002.12 2.14c1.88.56 9.38.56 9.38.56s7.5 0 9.38-.56a3.02 3.02 0 002.12-2.14A31.6 31.6 0 0024 12a31.6 31.6 0 00-.5-5.8zM9.75 15.52V8.48L15.82 12l-6.07 3.52z"/></svg>
+              <span>${ytDrawerLabel} ↗</span>
+            </a>
+          </div>
+        ` : ''}
       </div>
 
       <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px">
@@ -1359,13 +1391,15 @@
   }
 
   /* ------------------------------------------------------------------------
-     CURSOR-FOLLOWING BLUE AURA GRADIENT ON ALL DARK SECTIONS (.aura-stage)
+     CURSOR & MOBILE TOUCH-REACTIVE BLUE AURA GRADIENT (.aura-stage)
      ------------------------------------------------------------------------ */
   function initCursorAuraGlow() {
     const stages = $$('.aura-stage');
     if (!stages.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-    stages.forEach(stage => {
+    const isTouchEnv = window.matchMedia('(hover: none)').matches || window.innerWidth <= 1120;
+
+    stages.forEach((stage, stageIdx) => {
       const glow = $('.aura-cursor-glow', stage);
       if (!glow) return;
 
@@ -1374,6 +1408,8 @@
       let currentX = 62;
       let currentY = 44;
       let rafId = null;
+      let userInteracting = false;
+      let touchTimeout = null;
 
       const animate = () => {
         currentX += (targetX - currentX) * 0.11;
@@ -1392,21 +1428,67 @@
         if (!rafId) rafId = requestAnimationFrame(animate);
       };
 
-      stage.addEventListener('pointermove', e => {
+      const trackPoint = (clientX, clientY) => {
         const rect = stage.getBoundingClientRect();
         if (!rect.width || !rect.height) return;
-        targetX = Math.max(0, Math.min(100, ((e.clientX - rect.left) / rect.width) * 100));
-        targetY = Math.max(0, Math.min(100, ((e.clientY - rect.top) / rect.height) * 100));
+        targetX = Math.max(4, Math.min(96, ((clientX - rect.left) / rect.width) * 100));
+        targetY = Math.max(4, Math.min(96, ((clientY - rect.top) / rect.height) * 100));
+        userInteracting = true;
         stage.classList.add('is-pointer-active');
         startLoop();
+      };
+
+      stage.addEventListener('pointermove', e => {
+        trackPoint(e.clientX, e.clientY);
       }, { passive: true });
 
       stage.addEventListener('pointerleave', () => {
+        userInteracting = false;
         stage.classList.remove('is-pointer-active');
         targetX = 62;
         targetY = 44;
         startLoop();
       });
+
+      // Mobile touch tracking so dragging/tapping on phones pulls the blue aura smoothly
+      stage.addEventListener('touchstart', e => {
+        if (e.touches && e.touches[0]) {
+          clearTimeout(touchTimeout);
+          trackPoint(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: true });
+
+      stage.addEventListener('touchmove', e => {
+        if (e.touches && e.touches[0]) {
+          clearTimeout(touchTimeout);
+          trackPoint(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: true });
+
+      stage.addEventListener('touchend', () => {
+        touchTimeout = setTimeout(() => {
+          userInteracting = false;
+          stage.classList.remove('is-pointer-active');
+        }, 1600);
+      }, { passive: true });
+
+      // Smooth autonomous ambient drift on mobile/touchscreens so the blue glow visibly animates
+      if (isTouchEnv) {
+        const phase = stageIdx * 2.1;
+        const driftLoop = (now) => {
+          if (!userInteracting) {
+            const t = now * 0.00055 + phase;
+            const ax = 50 + Math.sin(t) * 28;
+            const ay = 46 + Math.cos(t * 0.78) * 22;
+            currentX += (ax - currentX) * 0.06;
+            currentY += (ay - currentY) * 0.06;
+            glow.style.setProperty('--mx', `${currentX.toFixed(2)}%`);
+            glow.style.setProperty('--my', `${currentY.toFixed(2)}%`);
+          }
+          requestAnimationFrame(driftLoop);
+        };
+        requestAnimationFrame(driftLoop);
+      }
     });
   }
 

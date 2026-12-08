@@ -189,24 +189,21 @@
                 <img src="assets/img/retrato-05-marketing.jpg" alt="Alessia Iachini in blue blazer holding This Is Marketing" loading="lazy" />
                 <span class="about-photo-caption" data-i18n="about_cap_1">PORTRAIT · BRAND STRATEGY</span>
               </div>
-              <div class="about-photo-card about-photo-card--onset" data-lightbox-src="assets/img/retrato-06-libros.jpg" data-lightbox-caption-en="Alessia Iachini — Strategic Leadership & Continuous Learning" data-lightbox-caption-es="Alessia Iachini — Liderazgo Estratégico y Formación Continua">
+              <div class="about-photo-card about-photo-card--onset about-mobile-only" data-lightbox-src="assets/img/retrato-06-libros.jpg" data-lightbox-caption-en="Alessia Iachini — Strategic Leadership & Continuous Learning" data-lightbox-caption-es="Alessia Iachini — Liderazgo Estratégico y Formación Continua">
                 <img src="assets/img/retrato-06-libros.jpg" alt="Alessia Iachini studio portrait with business and strategy books" loading="lazy" />
                 <span class="about-photo-caption" data-i18n="about_cap_2">STUDIO · STRATEGIC LEADERSHIP</span>
               </div>
             </div>
 
-            <!-- Full Studio Editorial Lookbook Strip (All remaining portraits from Folder 02) -->
-            <div class="about-lookbook-strip" aria-label="Editorial studio portraits">
-              <button type="button" class="lookbook-thumb" data-lightbox-src="assets/img/retrato-01-hero.jpg" data-lightbox-caption-en="Alessia Iachini — Editorial Studio Portrait" data-lightbox-caption-es="Alessia Iachini — Retrato Editorial de Estudio" aria-label="View portrait 1">
-                <img src="assets/img/retrato-01-hero.jpg" alt="Studio portrait black blazer" loading="lazy" />
-              </button>
-              <button type="button" class="lookbook-thumb" data-lightbox-src="assets/img/retrato-02-telefono.jpg" data-lightbox-caption-en="Alessia Iachini — Digital Content & Brand Direction" data-lightbox-caption-es="Alessia Iachini — Dirección de Contenidos y Estrategia Digital" aria-label="View portrait 2">
+            <!-- Mobile Studio Editorial Lookbook Strip (Duplicate black-blazer photo removed) -->
+            <div class="about-lookbook-strip about-mobile-only" aria-label="Editorial studio portraits">
+              <button type="button" class="lookbook-thumb" data-lightbox-src="assets/img/retrato-02-telefono.jpg" data-lightbox-caption-en="Alessia Iachini — Digital Content & Brand Direction" data-lightbox-caption-es="Alessia Iachini — Dirección de Contenidos y Estrategia Digital" aria-label="View portrait 1">
                 <img src="assets/img/retrato-02-telefono.jpg" alt="Studio portrait recording with smartphone" loading="lazy" />
               </button>
-              <button type="button" class="lookbook-thumb" data-lightbox-src="assets/img/retrato-03-ipad.jpg" data-lightbox-caption-en="Alessia Iachini — Executive Planning & Brand Architecture" data-lightbox-caption-es="Alessia Iachini — Planificación Ejecutiva y Arquitectura de Marca" aria-label="View portrait 3">
+              <button type="button" class="lookbook-thumb" data-lightbox-src="assets/img/retrato-03-ipad.jpg" data-lightbox-caption-en="Alessia Iachini — Executive Planning & Brand Architecture" data-lightbox-caption-es="Alessia Iachini — Planificación Ejecutiva y Arquitectura de Marca" aria-label="View portrait 2">
                 <img src="assets/img/retrato-03-ipad.jpg" alt="Studio portrait with tablet" loading="lazy" />
               </button>
-              <button type="button" class="lookbook-thumb" data-lightbox-src="assets/img/retrato-04-lentes.jpg" data-lightbox-caption-en="Alessia Iachini — Editorial Research & Consulting" data-lightbox-caption-es="Alessia Iachini — Investigación Editorial y Consultoría" aria-label="View portrait 4">
+              <button type="button" class="lookbook-thumb" data-lightbox-src="assets/img/retrato-04-lentes.jpg" data-lightbox-caption-en="Alessia Iachini — Editorial Research & Consulting" data-lightbox-caption-es="Alessia Iachini — Investigación Editorial y Consultoría" aria-label="View portrait 3">
                 <img src="assets/img/retrato-04-lentes.jpg" alt="Studio portrait with glasses and notebook" loading="lazy" />
               </button>
             </div>
@@ -717,39 +714,32 @@
        ====================================================================== -->
   <div class="modal-backdrop" id="modal-backdrop"></div>
 
-  <!-- 1. Decoupled Native HTML5 Video Player Modal (16:9 & 9:16) -->
-  <div class="center-modal" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
-    <div class="modal-head">
-      <div>
-        <small id="video-modal-kicker" style="font-size:0.72rem;letter-spacing:0.1em;color:var(--brand-cyan);text-transform:uppercase;display:block;margin-bottom:4px">16:9 HD VIDEO</small>
-        <h3 id="video-modal-title" style="font-size:1.25rem;font-weight:600;letter-spacing:-0.02em">Cannes Lions Application Video</h3>
-      </div>
-      <button type="button" class="modal-close-btn" data-close-modal aria-label="Close video modal">✕</button>
-    </div>
-
-    <div class="video-stage" id="video-stage">
+  <!-- 1. Frameless Native HTML5 Video Player (16:9 & 9:16 — Zero Black Frame Box, Soft Bottom Gradient Info) -->
+  <div class="center-modal video-modal--frameless" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <div class="video-lightbox-card" id="video-stage">
+      <button type="button" class="photo-lightbox-close" data-close-modal aria-label="Close video player">✕</button>
       <video id="video-player-el" controls playsinline preload="metadata"></video>
       <div class="video-fallback-wrap" id="video-fallback-wrap">
         <img id="video-modal-poster" src="assets/img/posters/poster-cannes-application.jpg" alt="Video preview poster" />
         <div class="video-stage-hud">
           <div style="display:flex;justify-content:space-between;align-items:center">
-            <span class="media-spec-tag" id="video-fallback-tag">AWAITING FINAL VIDEO UPLOAD</span>
+            <span class="media-spec-tag" id="video-fallback-tag">HD VIDEO</span>
             <span class="media-spec-tag" id="video-modal-duration">01:39</span>
           </div>
           <div>
             <div class="video-progress-bar"><div class="video-progress-fill" id="video-progress-fill"></div></div>
             <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;color:var(--brand-mist)">
-              <span id="video-status-label">Pending video upload in Drive folder…</span>
-              <span>HD 1080p Ready</span>
+              <span id="video-status-label">HD Video Ready</span>
+              <span>HD Ready</span>
             </div>
           </div>
         </div>
       </div>
+      <div class="video-lightbox-overlay">
+        <span class="photo-lightbox-kicker" id="video-modal-kicker">16:9 HD VIDEO</span>
+        <p class="photo-lightbox-caption" id="video-modal-title">Cannes Lions Application Video</p>
+      </div>
     </div>
-
-    <p id="video-modal-note" style="font-size:0.82rem;color:var(--ink-light-muted)">
-      Native HD playback — optimized for instant streaming on desktop &amp; mobile.
-    </p>
   </div>
 
   <!-- 1B. Frameless Enlarged Photo Lightbox (Pure Photo + Soft Bottom Gradient Caption) -->
